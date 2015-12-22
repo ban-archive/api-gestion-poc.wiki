@@ -3,28 +3,38 @@ le but est de vérifier que la modélisation retenue fonctionne bien pour tous l
 
 1. Lieu-dit avec CP différent de celui de  sa commune
 
-        2 avenue d’Adoua, Juan les Pins, 06160 Antibes
+    Adresse |
+    --------|
+    2 avenue d’Adoua, Juan les Pins, 06160 Antibes|
+ 
+2. Deux voies homonymes, avec lieu-dit
 
-1. Deux voies homonymes, avec lieu-dit
-
-    Voie 1 | Voie 2
-    -------|-------
+    Adresse 1 | Adresse 2
+    ----------|----------
     1 place de la République, **Romette**, 05000 Gap |1 place de la République, 05000 Gap
-
-1. Deux voies homonymes, sans lieu-dit
+ 
+3. Deux voies homonymes, sans lieu-dit
 
     Voie 1 | Voie 2
     -------|-------
-    Rue des Fermes, 01500 Ambronay **(CEA= 010072236H)** |Rue des Fermes, 01500 Ambronay **(CEA= 010072236T)**
-    Rue du Four, 01350 Ceyzerieu **(CEA= 0107322269)** |Rue du Four, 01350 Ceyzerieu **(CEA= 01073222AM)**
-    Impasse du Four, 01350 Ceyzerieu **(CEA= 01073222A6)** |Impasse du Four, 01350 Ceyzerieu **(CEA= 01073222C3)**
+    rue des Fermes, 01500 Ambronay **(CEA= 010072236H)** |rue des Fermes, 01500 Ambronay **(CEA= 010072236T)**
+    rue du Four, 01350 Ceyzerieu **(CEA= 0107322269)** |rue du Four, 01350 Ceyzerieu **(CEA= 01073222AM)**
+    impasse du Four, 01350 Ceyzerieu **(CEA= 01073222A6)** |impasse du Four, 01350 Ceyzerieu **(CEA= 01073222C3)**
+ 
+4. Numéro dans un lieu-dit non dénommé
 
-1. Numéro dans un lieu-dit non dénommé
-
-        6 Jourdan, 33500 Arveyres
-
-1. Voie scindée non numérotée (sur commune pluri-CP)
+    Adresse |
+    --------|
+    6 Jourdan, 33500 Arveyres|
+ 
+5. Voie scindée non numérotée (sur commune pluri-CP)
 
     Voie 1 | Voie 2
     -------|-------
     La Bolliaz, **01200** Chezery Forens |La Bolliaz, **01410** Chezery Forens
+ 
+6. même numéro sur voie multi-CP (dont l'une des ses portions se trouve rattachée à un Lieu-dit)
+
+    Adresse 1 | Adresse 2
+    ----------|----------
+    8 allée des Mimosas, **Juan Les Pins**, **06160** Antibes |8 allée des Mimosas, **06600** Antibes
