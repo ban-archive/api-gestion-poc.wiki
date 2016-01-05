@@ -38,3 +38,9 @@ le but est de vérifier que la modélisation retenue fonctionne bien pour tous l
     Adresse 1 | Adresse 2
     ----------|----------
     8 allée des Mimosas, **Juan Les Pins**, **06160** Antibes |8 allée des Mimosas, **06600** Antibes
+
+7. voie non numérotée attachée un quartier (ancienne commune) d'une commune
+
+    Voie |
+    -----|
+    L'Enchastre, **Châteauneuf les Moustiers**, 04120 La Palud sur Verdon|
