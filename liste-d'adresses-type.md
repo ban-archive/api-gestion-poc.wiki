@@ -44,3 +44,4 @@ le but est de vérifier que la modélisation retenue fonctionne bien pour tous l
     Voie |
     -----|
     L'Enchastre, **Châteauneuf les Moustiers**, 04120 La Palud sur Verdon|
+    Impasse du Ravelin, **Romette**, 05000 Gap|
