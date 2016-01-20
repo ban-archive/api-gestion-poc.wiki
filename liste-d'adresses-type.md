@@ -21,7 +21,7 @@ le but est de vérifier que la modélisation retenue fonctionne bien pour tous l
     rue du Four, 01350 Ceyzerieu **(CEA= 0107322269)** |rue du Four, 01350 Ceyzerieu **(CEA= 01073222AM)**
     impasse du Four, 01350 Ceyzerieu **(CEA= 01073222A6)** |impasse du Four, 01350 Ceyzerieu **(CEA= 01073222C3)**
 
-4. Numéro dans un lieu-dit non dénommé
+4. Numéro dans un lieu-dit non dénommé en tant que voie
 
     Adresse |
     --------|
