@@ -35,7 +35,7 @@ le but est de vérifier que la modélisation retenue fonctionne bien pour tous l
 
     :memo: à noter que ce cas est dénombré seulement 53 fois
  
-6. même numéro sur voie multi-CP (dont l'une des ses portions se trouve rattachée à un Lieu-dit)
+6. même numéro sur voies homonymes, avec CP différent (dont l'une des voies est attachée à un quartier)
 
     Adresse 1 | Adresse 2
     ----------:|----------:
