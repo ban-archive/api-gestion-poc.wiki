@@ -11,3 +11,5 @@ la nouvelle entité Group recense les zones de groupement d'adresses (Street, Lo
 * la table d'association GroupThroughMun permet elle-aussi l'attachement multiple d'une zone de groupement avec la commune, par exemple 1 CP partagé par 2 communes
 
 l'entité Position permet de référencer aussi les compléments d'adresse (genre RESIDENCE, BATIMENT, ENTREE, ...), tout en autorisant de construire une hiéarchie entre ces compléments (via la colonne position_id, qui permet de lier 2 occurences de Position entre elles)
+
+* l'entité PositionType permet également de recenser les différents types de positions (complément d'adresse; boîte aux lettres; compteurs gaz, edf; ...)
