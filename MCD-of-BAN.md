@@ -2,7 +2,7 @@ you can find **MCD** on Cacoo :
 [MCD](https://cacoo.com/diagrams/D0AM91ztrNbaoRGp)
 ![](https://cacoo.com/diagrams/D0AM91ztrNbaoRGp-F5B4C.png)
 
-la nouvelle entité Group recense les zones de groupement d'adresses (Street, Locality?, Postcode, ...);
+la nouvelle entité Group recense les zones de groupement d'adresses (Street, Locality?, District, Postcode, ...)
 
 * l'entité GroupType permet de définir ces différents types, avec la notion de référent, pour déterminer l'acteur responsable de sa maintenance, et peut-être des données ainsi collectées et attribuées
 
