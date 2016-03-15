@@ -1,6 +1,8 @@
 voici une liste d'adresses type
 le but est de vérifier que la modélisation retenue fonctionne bien pour tous les cas d’adresses existantes
 
+**Pour La Poste:**
+
 1. Lieu-dit avec CP différent de celui de  sa commune
 
     Adresse |
@@ -47,3 +49,29 @@ le but est de vérifier que la modélisation retenue fonctionne bien pour tous l
     -----:|
     L'Enchastre, **Châteauneuf les Moustiers**, 04120 La Palud sur Verdon|
     Impasse du Ravelin, **Romette**, 05000 Gap|
+
+
+**Pour l'IGN:**
+Notre spécificité est d'être centrée sur les données géographiques, qui ont une position, et qui sont modélisées avec une position et en référence à des objets avec position.
+
+1. Le type de voie
+Une voie commence en classique et se termine en métrique
+
+2. Le code postal sur une voie
+Sur une route, une ou deux adresses dépende(nt) d’un code postal différent du reste de la voie
+
+3. Les empilements d’adresses dans des résidences
+Les piles en particulier les adresses correspondent à des immeubles, résidence ou lotissement mais il n’y a pas d’adressage structuré pour reporter le toponyme sur le lieu-dit ou l’allias des tronçons et borner les voies.
+
+4. Les empilements d’adresses sur des voies de type différent
+Exemple 1: La rue a le même nom de rue sur les 2 communes mais il y a des adresses  ID_SGA pour chaque commune, ce qui crée un empilement : sur murat le quaire la rue est en linéaire et sur la bourboule la rue est en métrique. 
+Exemple 2: Empilements pour la « cité du moulin à vent » : nom de rue droite cite « le moulin a vent » en lineaire et nom de rue gauche R DE LA TREILLE en classique.
+
+5.Les attributs d’adresses
+La ville d’Arles dispose d’attributs sur les adresses qui sont importants (nb de caractères) et ne peuvent être intégrés dans le SGA :
+•	Types d’adresses métriques qui peuvent aller jusqu’à 15 551 (plus de 4 caractères)
+•	Indices de répétition numérique dépassant le 9 (plus de 1 caractère)
+
+6. Mauvais appariement
+Mauvais appariement des adresses à cause des types de voies non prises en compte (adresses rue de paris et avenue de paris vont être appariées)
+
