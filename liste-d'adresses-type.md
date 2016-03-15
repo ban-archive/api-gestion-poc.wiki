@@ -74,9 +74,7 @@ Exemple 2: Empilements pour la « cité du moulin à vent » : nom de rue droite
 5. Les attributs d’adresses
 La ville d’Arles dispose d’attributs sur les adresses qui sont importants (nb de caractères) et ne peuvent être intégrés dans le SGA :+1:   
 Types d’adresses métriques qui peuvent aller jusqu’à 15 551 (plus de 4 caractères)  
-
-Indices de répétition numérique dépassant le 9 (plus de 1 caractère)
-  
+Indices de répétition numérique dépassant le 9 (plus de 1 caractère) 
 
 6. Mauvais appariement
 Mauvais appariement des adresses à cause des types de voies non prises en compte (adresses rue de paris et avenue de paris vont être appariées)
