@@ -51,9 +51,11 @@ le but est de vérifier que la modélisation retenue fonctionne bien pour tous l
     Impasse du Ravelin, **Romette**, 05000 Gap|
 
 
-**Pour l'IGN:**
+**Pour l'IGN:**  
+
 Notre spécificité est d'être centrée sur les données géographiques, qui ont une position, et qui sont modélisées avec une position et en référence à des objets avec position.
 Ici: empilement d'adresses = superposition de points adresses, qui n'avaient pas de géométrie initialement, et qui ont été interpolées (à la parcelle, à la voie ou à la commune).
+  
 
 1. Le type de voie
 Une voie commence en classique et se termine en métrique
