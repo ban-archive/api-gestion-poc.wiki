@@ -53,7 +53,8 @@ le but est de vérifier que la modélisation retenue fonctionne bien pour tous l
 
 **Pour l'IGN:**  
 
-Notre spécificité est d'être centrée sur les données géographiques, qui ont une position, et qui sont modélisées avec une position et en référence à des objets avec position.
+Notre spécificité est d'être centrée sur les données géographiques, qui ont une position, et qui sont modélisées avec une position et en référence à des objets avec position.  
+
 Ici: empilement d'adresses = superposition de points adresses, qui n'avaient pas de géométrie initialement, et qui ont été interpolées (à la parcelle, à la voie ou à la commune).
   
 
@@ -74,6 +75,7 @@ Exemple 2: Empilements pour la « cité du moulin à vent » : nom de rue droite
 La ville d’Arles dispose d’attributs sur les adresses qui sont importants (nb de caractères) et ne peuvent être intégrés dans le SGA :
 * Types d’adresses métriques qui peuvent aller jusqu’à 15 551 (plus de 4 caractères)
 * Indices de répétition numérique dépassant le 9 (plus de 1 caractère)
+  
 
 6. Mauvais appariement
 Mauvais appariement des adresses à cause des types de voies non prises en compte (adresses rue de paris et avenue de paris vont être appariées)
