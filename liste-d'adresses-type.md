@@ -71,10 +71,11 @@ Les piles en particulier les adresses correspondent à des immeubles, résidence
 Exemple 1: La rue a le même nom de rue sur les 2 communes mais il y a des adresses  ID_SGA pour chaque commune, ce qui crée un empilement : sur murat le quaire la rue est en linéaire et sur la bourboule la rue est en métrique. 
 Exemple 2: Empilements pour la « cité du moulin à vent » : nom de rue droite cite « le moulin a vent » en lineaire et nom de rue gauche R DE LA TREILLE en classique.
 
-5.Les attributs d’adresses
-La ville d’Arles dispose d’attributs sur les adresses qui sont importants (nb de caractères) et ne peuvent être intégrés dans le SGA :
-* Types d’adresses métriques qui peuvent aller jusqu’à 15 551 (plus de 4 caractères)
-* Indices de répétition numérique dépassant le 9 (plus de 1 caractère)
+5. Les attributs d’adresses
+La ville d’Arles dispose d’attributs sur les adresses qui sont importants (nb de caractères) et ne peuvent être intégrés dans le SGA :+1:   
+Types d’adresses métriques qui peuvent aller jusqu’à 15 551 (plus de 4 caractères)  
+
+Indices de répétition numérique dépassant le 9 (plus de 1 caractère)
   
 
 6. Mauvais appariement
