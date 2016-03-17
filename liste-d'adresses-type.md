@@ -52,6 +52,7 @@ le but est de vérifier que la modélisation retenue fonctionne bien pour tous l
 
 
 **Pour l'IGN:**  
+_(Merci d'indiquer des cas précis, des exemples, qui pourront servir à terme à des tests unitaires)._
 
 Notre spécificité est d'être centrée sur les données géographiques, qui ont une position, et qui sont modélisées avec une position et en référence à des objets avec position.  
 
