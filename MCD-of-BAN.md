@@ -14,4 +14,4 @@ l'entité Position permet de référencer aussi les compléments d'adresse (genr
 
 * l'entité PositionType permet également de recenser les différents types de positions (complément d'adresse; boîte aux lettres; compteurs gaz, edf; ...)
 
-* l'entité Postcode référencie les codes postaux (avec le libellé Acheminement)
+enfin l'entité Postcode référencie les codes postaux (avec le libellé Acheminement)
