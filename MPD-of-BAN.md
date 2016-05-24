@@ -1,4 +1,4 @@
-![](https://github.com/laurentlabrunie/Utile/blob/master/utile/model.png)
+[![](https://github.com/laurentlabrunie/Utile/blob/master/utile/model.png)](https://github.com/laurentlabrunie/Utile/blob/master/utile/model.pdf)
 
 Click droit [ICI](https://github.com/laurentlabrunie/Utile/blob/master/utile/model.pdf) puis "enregistrer sous" pour obtenir le pdf.
 
