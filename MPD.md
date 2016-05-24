@@ -1,1 +1,0 @@
-[MPD SChema](https://goo.gl/photos/ZVEk5Mxb4aS8tWFj8)
