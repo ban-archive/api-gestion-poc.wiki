@@ -1,1 +1,1 @@
-![MPD Schema](https://drive.google.com/file/d/0BwvL7vdeWZzHZjFZUDZaS0dsTnM/view?usp=sharing)
+![MPD Schema](https://goo.gl/photos/ZVEk5Mxb4aS8tWFj8)
