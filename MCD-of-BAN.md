@@ -1,4 +1,4 @@
-[f](https://github.com/laurentlabrunie/Utile/utile/model.png)
+![](https://github.com/laurentlabrunie/Utile/blob/master/utile/model.png)
 
 la nouvelle entité Group recense les zones de groupement d'adresses (Street, Area)
 
