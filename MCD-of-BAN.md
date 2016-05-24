@@ -1,6 +1,4 @@
-you can find **MCD** on Cacoo :
-[MCD](https://cacoo.com/diagrams/g45eQxDsRMIs5D1q)
-![](https://cacoo.com/diagrams/g45eQxDsRMIs5D1q-F5B4C.png)
+![](http://www.casimages.com/i/160524112241415456.png.html)
 
 la nouvelle entité Group recense les zones de groupement d'adresses (Street, Area)
 
