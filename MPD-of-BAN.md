@@ -1,6 +1,6 @@
 ![](https://github.com/laurentlabrunie/Utile/blob/master/utile/model.png)
 
-Click droit [ICI](https://github.com/laurentlabrunie/Utile/blob/master/utile/model.pdf) puis "enregistrer sous" pour obtenir le pdf.
+Click droit [ICI](https://github.com/laurentlabrunie/Utile/blob/master/utile/model.pdf) puis "enregistrer le lien sous" pour obtenir le pdf.
 
 la nouvelle entité Group recense les zones de groupement d'adresses (Street, Area)
 
