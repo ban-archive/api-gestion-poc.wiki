@@ -1,4 +1,4 @@
-![URL=http://www.casimages.com/i/160524112241415456.png.html][IMG]http://nsa38.casimages.com/img/2016/05/24/160524112241415456.png[/IMG]
+![URL=http://www.casimages.com/i/160524112241415456.png.html](http://nsa38.casimages.com/img/2016/05/24/160524112241415456.png)[/URL]
 
 la nouvelle entité Group recense les zones de groupement d'adresses (Street, Area)
 
