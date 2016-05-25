@@ -2,8 +2,6 @@ Date de la version de la base d'où est issu le MPD : 20/05/2016
 
 ![](https://github.com/laurentlabrunie/Utile/blob/master/utile/files/ban/model.png)
 
-https://github.com/laurentlabrunie/Utile/tree/master/utile/files/ban/model.html
-
 * Certains type de données sont identifées à "other" car l'outil de modélisation n'a pas pu faire le rapprochement.
 
 L'entité Group recense les zones de groupement d'adresses (Street, Area)
