@@ -1,8 +1,8 @@
 Date de la version de la base d'où est issu le MPD : 20/05/2016
 
-![](https://github.com/laurentlabrunie/Utile/blob/master/utile/model.png)
+![](https://github.com/laurentlabrunie/Utile/blob/master/utile/files/ban/model.png)
 
-Click droit [ICI](https://github.com/laurentlabrunie/Utile/blob/master/utile/model.pdf) puis "enregistrer le lien sous" pour obtenir le pdf.
+Click droit [ICI](https://github.com/laurentlabrunie/Utile/blob/master/utile//files/ban/model.pdf) puis "enregistrer le lien sous" pour obtenir le pdf.
 
 * Certains type de données sont identifées à "other" car l'outil de modélisation n'a pas pu faire le rapprochement.
 
