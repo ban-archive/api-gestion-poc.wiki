@@ -2,7 +2,7 @@ Date de la version de la base d'où est issu le MPD : 20/05/2016
 
 ![](https://github.com/laurentlabrunie/Utile/blob/master/utile/files/ban/model.png)
 
-[Dico de données]((https://github.com/laurentlabrunie/Utile/blob/master/utile/files/ban/Dico de données.xls)
+[Dico de données](https://github.com/laurentlabrunie/Utile/blob/master/utile/files/ban/Dico de données.xls)
 
 * Certains type de données sont identifées à "other" car l'outil de modélisation n'a pas pu faire le rapprochement.
 
