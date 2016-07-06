@@ -103,7 +103,7 @@ Ce pas-à-pas est dédié à une machine Linux, par exemple une Debian ou Ubuntu
     plugins         = python3
     ```
 
-1. Créer un fichier de config Nginx `/etc/nginx/sites-enabled/ban`
+1. Créer un fichier de config Nginx `/etc/nginx/sites-enabled/ban`, en pensant à changer le nom de domaine
 
     ```
     # the upstream component nginx needs to connect to
@@ -132,4 +132,9 @@ Ce pas-à-pas est dédié à une machine Linux, par exemple une Debian ou Ubuntu
         }
     }
     ```
-[TO BE CONTINUED…]
+
+    Penser dans un deuxième temps à mettre en place la gestion SSL.
+
+1. Redémarrer les services
+
+        sudo systemctl restart uwsgi nginx
