@@ -9,7 +9,7 @@ Ce pas-à-pas est dédié à une machine Linux, par exemple une Debian ou Ubuntu
 
 1. Créer un user Unix dédié
 
-    sudo useradd -N ban
+        sudo useradd -N ban
 
 1. Créer un dossier de déploiement
 
