@@ -42,6 +42,12 @@ Ce pas-à-pas est adapté à une machine sous Debian ou Ubuntu Server.
 
         sudo -u postgres createdb ban -O ban
 
+1. Activer les extensions postgis et hstore
+
+        psql ban
+        CREATE EXTENSION postgis;
+        CREATE EXTENSION hstore;
+
 1. Initialiser la base
 
         ban db:create
