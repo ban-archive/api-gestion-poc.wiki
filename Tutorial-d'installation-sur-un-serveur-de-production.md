@@ -30,4 +30,8 @@ Ce pas-à-pas est dédié à une machine Linux, par exemple une Debian ou Ubuntu
 
         pip install -r /srv/ban/src/requirements.txt
 
+1. Créer un user Postgresql (avec le même nom que le user Unix pour utiliser la connexion locale sans mot de passe)
+
+        sudo -u postgres createuser ban
+
 [TO BE CONTINUED…]
