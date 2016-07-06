@@ -125,7 +125,7 @@ Ce pas-à-pas est dédié à une machine Linux, par exemple une Debian ou Ubuntu
         # max upload size
         client_max_body_size 5M;   # adjust to taste
 
-        # Finally, send all non-media requests to the Django server.
+        # Finally, send all non-media requests to the WSGI server.
         location / {
             uwsgi_pass  ban;
             include     /home/ban/uwsgi_params;
