@@ -44,7 +44,7 @@ Ce pas-à-pas est adapté à une machine sous Debian ou Ubuntu Server.
 
 1. Activer les extensions postgis et hstore
 
-        psql ban
+        sudo -u postgres psql ban
         CREATE EXTENSION postgis;
         CREATE EXTENSION hstore;
 
