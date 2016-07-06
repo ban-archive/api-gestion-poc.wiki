@@ -56,80 +56,80 @@ Ce pas-à-pas est dédié à une machine Linux, par exemple une Debian ou Ubuntu
 
 1. Créer un fichier /srv/ban/uwsgi_params avec le contenu suivant (sans le modifier):
 
-```
-uwsgi_param  QUERY_STRING       $query_string;
-uwsgi_param  REQUEST_METHOD     $request_method;
-uwsgi_param  CONTENT_TYPE       $content_type;
-uwsgi_param  CONTENT_LENGTH     $content_length;
+    ```
+    uwsgi_param  QUERY_STRING       $query_string;
+    uwsgi_param  REQUEST_METHOD     $request_method;
+    uwsgi_param  CONTENT_TYPE       $content_type;
+    uwsgi_param  CONTENT_LENGTH     $content_length;
 
-uwsgi_param  REQUEST_URI        $request_uri;
-uwsgi_param  PATH_INFO          $document_uri;
-uwsgi_param  DOCUMENT_ROOT      $document_root;
-uwsgi_param  SERVER_PROTOCOL    $server_protocol;
-uwsgi_param  REQUEST_SCHEME     $scheme;
-uwsgi_param  HTTPS              $https if_not_empty;
+    uwsgi_param  REQUEST_URI        $request_uri;
+    uwsgi_param  PATH_INFO          $document_uri;
+    uwsgi_param  DOCUMENT_ROOT      $document_root;
+    uwsgi_param  SERVER_PROTOCOL    $server_protocol;
+    uwsgi_param  REQUEST_SCHEME     $scheme;
+    uwsgi_param  HTTPS              $https if_not_empty;
 
-uwsgi_param  REMOTE_ADDR        $remote_addr;
-uwsgi_param  REMOTE_PORT        $remote_port;
-uwsgi_param  SERVER_PORT        $server_port;
-```
+    uwsgi_param  REMOTE_ADDR        $remote_addr;
+    uwsgi_param  REMOTE_PORT        $remote_port;
+    uwsgi_param  SERVER_PORT        $server_port;
+    ```
 
 1. Create a file /etc/uwsgi/apps-enabled/ban with this content
 
-```
-[uwsgi]
-uid = ban
-gid = users
-# Python related settings
-# the base directory (full path)
-chdir           = /srv/ban/
-# Ban's wsgi module
-module          = ban.http
-# the virtualenv (full path)
-home            = /srv/ban/venv
+    ```
+    [uwsgi]
+    uid = ban
+    gid = users
+    # Python related settings
+    # the base directory (full path)
+    chdir           = /srv/ban/
+    # Ban's wsgi module
+    module          = ban.http
+    # the virtualenv (full path)
+    home            = /srv/ban/venv
 
-# process-related settings
-# master
-master          = true
-# maximum number of worker processes
-processes       = 4
-# the socket (use the full path to be safe
-socket          = /srv/ban/uwsgi.sock
-# ... with appropriate permissions - may be needed
-chmod-socket    = 666
-stats           = /srv/ban/stats.sock
-# clear environment on exit
-vacuum          = true
-plugins         = python3
-```
+    # process-related settings
+    # master
+    master          = true
+    # maximum number of worker processes
+    processes       = 4
+    # the socket (use the full path to be safe
+    socket          = /srv/ban/uwsgi.sock
+    # ... with appropriate permissions - may be needed
+    chmod-socket    = 666
+    stats           = /srv/ban/stats.sock
+    # clear environment on exit
+    vacuum          = true
+    plugins         = python3
+    ```
 
 1. Créer un fichier de config Nginx `/etc/nginx/sites-enabled/ban`
 
-```
-# the upstream component nginx needs to connect to
-upstream ban {
-    server unix:///home/ban/uwsgi.sock;
-}
-
-# configuration of the server
-server {
-    # the port your site will be served on
-    listen      80;
-    listen   [::]:80;
-    listen      443 ssl;
-    listen   [::]:443 ssl;
-    # the domain name it will serve for
-    server_name your-domain.org;
-    charset     utf-8;
-
-    # max upload size
-    client_max_body_size 5M;   # adjust to taste
-
-    # Finally, send all non-media requests to the Django server.
-    location / {
-        uwsgi_pass  ban;
-        include     /home/ban/uwsgi_params;
+    ```
+    # the upstream component nginx needs to connect to
+    upstream ban {
+        server unix:///home/ban/uwsgi.sock;
     }
-}
-```
+
+    # configuration of the server
+    server {
+        # the port your site will be served on
+        listen      80;
+        listen   [::]:80;
+        listen      443 ssl;
+        listen   [::]:443 ssl;
+        # the domain name it will serve for
+        server_name your-domain.org;
+        charset     utf-8;
+
+        # max upload size
+        client_max_body_size 5M;   # adjust to taste
+
+        # Finally, send all non-media requests to the Django server.
+        location / {
+            uwsgi_pass  ban;
+            include     /home/ban/uwsgi_params;
+        }
+    }
+    ```
 [TO BE CONTINUED…]
