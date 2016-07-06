@@ -1,4 +1,4 @@
-**Warning, ceci est un pas-à-pas qui fait certains raccourcis pour les besoins de l'exercice, il est important qu'avant toute ouverture au public un administrateur système ait pris la main sur le serveur (fail2ban, monitoring, etc.)**
+**Warning, ceci est un pas-à-pas qui fait certains raccourcis pour les besoins de l'exercice, il est important qu'avant toute ouverture au public un administrateur système ait pris la main sur le serveur (SSL, fail2ban, monitoring, etc.)**
 
 Ce pas-à-pas est dédié à une machine Linux, par exemple une Debian ou Ubuntu Server.
 
