@@ -80,7 +80,7 @@ Ce pas-à-pas est adapté à une machine sous Debian ou Ubuntu Server.
     uwsgi_param  SERVER_PORT        $server_port;
     ```
 
-1. Create a file /etc/uwsgi/apps-enabled/ban with this content
+1. Créer un fichier /etc/uwsgi/apps-enabled/ban avec ce contenu:
 
     ```
     [uwsgi]
