@@ -4,7 +4,7 @@ Ce pas-à-pas est adapté à une machine sous Debian ou Ubuntu Server.
 
 1. Installer les dépendances système
 
-        sudo apt install python3.5 python3.5-dev python-virtualenv wget nginx uwsgi uwsgi-plugin-python3 postgresql-9.5 postgresql-9.5-postgis-2.2 git
+        sudo apt install python3.4 python3.4-dev python-virtualenv wget nginx uwsgi uwsgi-plugin-python3 postgresql-9.5 postgresql-9.5-postgis-2.2 git
 
 
 1. Créer un user Unix dédié
