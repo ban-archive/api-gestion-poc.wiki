@@ -32,6 +32,7 @@ Ce pas-à-pas est adapté à une machine sous Debian ou Ubuntu Server.
 
 1. Installer localement la ban
 
+
         python /srv/ban/src/setup.py develop
 
 1. Créer un user Postgresql (avec le même nom que le user Unix pour utiliser la connexion locale sans mot de passe)
@@ -114,7 +115,7 @@ Ce pas-à-pas est adapté à une machine sous Debian ou Ubuntu Server.
     ```
     # the upstream component nginx needs to connect to
     upstream ban {
-        server unix:///home/ban/uwsgi.sock;
+        server unix:///srv/ban/uwsgi.sock;
     }
 
     # configuration of the server
@@ -134,7 +135,7 @@ Ce pas-à-pas est adapté à une machine sous Debian ou Ubuntu Server.
         # Finally, send all non-media requests to the WSGI server.
         location / {
             uwsgi_pass  ban;
-            include     /home/ban/uwsgi_params;
+            include     /srv/ban/uwsgi_params;
         }
     }
     ```
