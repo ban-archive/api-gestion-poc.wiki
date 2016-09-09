@@ -145,3 +145,7 @@ Ce pas-à-pas est adapté à une machine sous Debian ou Ubuntu Server.
 1. Redémarrer les services
 
         sudo systemctl restart uwsgi nginx
+
+        en cas d'absence de la commande systemctl, utiliser +service+ à la place
+        sudo service uwsgi restart
+        sudo service nginx restart
