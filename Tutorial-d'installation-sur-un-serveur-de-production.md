@@ -30,6 +30,9 @@ Ce pas-à-pas est adapté à une machine sous Debian ou Ubuntu Server.
 
         pip install -r /srv/ban/src/requirements.txt
 
+        attention, en cas de présence d'un proxy, il sera nécessaire d'ajouter l'option --proxy
+        pip install -r /srv/ban/src/requirements.txt --proxy=http://user:pwd@url:port
+
 1. Installer localement la ban
 
         se positionner d'abord dans le dossier source /srv/ban/src/
