@@ -17,7 +17,7 @@ Ce pas-à-pas est adapté à une machine sous Debian ou Ubuntu Server.
 
 1. Créer un virtualenv et l'activer
 
-        virtualenv /srv/ban/venv --python=/usr/bin/python3.5
+        virtualenv /srv/ban/venv --python=/usr/bin/python3.4
         source /srv/ban/venv/bin/activate
 
 1. Cloner le code source de l'API
