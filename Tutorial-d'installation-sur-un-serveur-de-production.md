@@ -34,7 +34,7 @@ Ce pas-à-pas est adapté à une machine sous Debian ou Ubuntu Server.
 
         pip install -r /srv/ban/src/requirements.txt --proxy=http://user:pwd@url:port
 
-    Dans ce cas, les sous dépendances peuvent poser problème et empêcher les installations : dans ce cas, les identifier et les installer 1 à 1. Par exemple (c'est le seul cas d'ailleurs à ce jour), pour installer bcrypt(==3.1.1), qui a elle même pour dépendance cffi(>1.1), il faut installer cffi avant. Dans mon cas, la dernière version de cffi >1.1 était à 1.8.3. Donc :
+    Dans ce cas, les sous dépendances peuvent poser problème et empêcher les installations : dans ce cas, les identifier et les installer 1 à 1. Par exemple (c'est le seul cas d'ailleurs à ce jour), pour installer bcrypt(==3.1.1), qui a elle même pour dépendance cffi(>1.1), il faut installer cffi avant. Dans mon cas, la dernière version de cffi >1.1 était à 1.8.3.
 
        pip install cffi>1 --proxy=http://user:pwd@url:port
 
