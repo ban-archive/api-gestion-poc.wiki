@@ -32,6 +32,10 @@ Ce pas-à-pas est adapté à une machine sous Debian ou Ubuntu Server.
 
         attention, en cas de présence d'un proxy, il sera nécessaire d'ajouter l'option --proxy
         pip install -r /srv/ban/src/requirements.txt --proxy=http://user:pwd@url:port
+        Dans ce cas, les sous dépendances peuvent poser problème et empêcher les installations : dans ce cas, les identifier et les installer 1 à 1.
+        Par exemple (c'est le seul cas d'ailleurs à ce jour), pour installer bcrypt(==3.1.1), il est nécessaire d'installer cffi(>1.1) avant. Dans mon cas, la dernière version de cffi >1.1 était à 1.8.3.
+        Donc :
+        pip install cffi>1 --proxy=http://user:pwd@url:port
 
 1. Installer localement la ban
 
