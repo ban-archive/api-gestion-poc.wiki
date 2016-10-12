@@ -99,7 +99,7 @@ Ce pas-à-pas est adapté à une machine sous Debian ou Ubuntu Server.
     # the base directory (full path)
     chdir           = /srv/ban/
     # Ban's wsgi module
-    module          = ban.http
+    module          = ban.http.api:app
     # the virtualenv (full path)
     home            = /srv/ban/venv
 
