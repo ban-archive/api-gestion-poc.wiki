@@ -1,5 +1,4 @@
 #Ressources principales
-![](https://github.com/odorie/files/blob/master/ban/modele/modele_main_ressources.png)
 
 Le modèle comprend les ressources principales suivantes :
 
@@ -98,10 +97,17 @@ Champs|Type|Description
 :-----|:---|:----------
 id|varchar(50)|Identifiant composé de 3 parties : "ban", un acronyme représentant la ressource, un uuid. Exemple ban-municipality-65e742d51c534d49a45fd7cdf7425572
 attributes|hstore|Liste de clé-valeur pour stocker de façon souple différents types d'informations
-version|integer|Version de l'objet. Lors de la création de l'objet ce champ vaut 1. Puis à la première modification de l’objet, celui-ci passe à 2 
+version|integer|Version de l'objet. Lors de la création de l'objet ce champ vaut 1. Puis à la première modification de l’objet, celui-ci passe à 2...
 created_at|timestamp with time zone|date à laquelle l'objet a été créé
 created_by_id|objet session|session qui a créé l'objet (avec son identifiant, le nom du client, le nom de l'utilisateur)
 modified_at|timestamp with time zone|date à laquelle l'objet a été modifiée pour la dernière fois
 modified_by_id|objet session|session qui a modifié l'objet pour la dernière fois
  
 municipality|varchar(50)|Lien vers la municipality
+
+# Les autres ressources
+
+## Version
+
+
+## Diff
