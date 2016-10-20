@@ -45,8 +45,7 @@ En retour, on obtient :
 - **les objets en json** (cf [ressources de l'API](doc_modele_api.md) pour une description des différents champs de chaque ressource)
 
 
-
-    - soit une collection d'objets : (exemple pour http://<serveur-api-ban>/municipality )   
++ soit une collection d'objets : (exemple pour http://rks0911w262.ign.fr:5959/municipality )   
 
 ````
 	{
@@ -82,7 +81,7 @@ En retour, on obtient :
 
 ````
 
-     - soit un objet : (exemple pour http://<serveur-api-ban>/municipality/ban-municipality-11e80cc7e7d44e478cf5abad72b6a511)
++ soit un objet : (exemple pour http://rks0911w262.ign.fr:5959/municipality/ban-municipality-11e80cc7e7d44e478cf5abad72b6a511)
 	   
 ````
 	{
@@ -148,8 +147,6 @@ Remarques préalables:
 
 ## Affichage des objets liés
 
-Le paramètre field de la requête GET permet d'afficher les objets liés.
-
 Par défaut, le get standard ne récupère que les identifiants des objets liés :
 
 	http://rks0911w262.ign.fr:5959/group/ban-group-143510aa44704d0f93c0b22464bf51a3
@@ -163,14 +160,14 @@ Par défaut, le get standard ne récupère que les identifiants des objets liés
 		"municipality": "ban-municipality-822dace1b7b84b78b66ee734dee52e0d"
 	}
 
-Il est possible d'afficher les objets liés en ajoutant fields=*.* aux requêtes. Ceci est valable aussi bien pour les GET renvoyant des collections d'objets que pour les GET renvoyant un seul objet. On peut aussi afficher les objets liés aux objets liés avec le paramètre fields=*.*.* ...
+Il est possible d'afficher les objets liés en ajoutant **fields=\*.*** aux requêtes. Ceci est valable aussi bien pour les GET renvoyant des collections d'objets que pour les GET renvoyant un seul objet. On peut aussi afficher les objets liés aux objets liés avec le paramètre **fields=\*.\*.*** ...
 
 Quelques exemples:
 
-**/{ressource}?fields=\*.\*** : renvoie les 20 premiers objets de la {ressource} ainsi que les objets liés directement à chaque objet.
+**/{ressource}?fields=\*.*** : renvoie les 20 premiers objets de la {ressource} ainsi que les objets liés directement à chaque objet.
 
 
-**/{ressource}/{id}?fields=\*.\*** : renvoie l'objet de la {ressource} ayant  l'identifiant {id} ainsi que les objets liés directement à cet objet.
+**/{ressource}/{id}?fields=\*.*** : renvoie l'objet de la {ressource} ayant  l'identifiant {id} ainsi que les objets liés directement à cet objet.
 
 	http://rks0911w262.ign.fr:5959/group/ban-group-143510aa44704d0f93c0b22464bf51a3?fields=*.*
 	
@@ -197,8 +194,6 @@ Quelques exemples:
 			}
 	}
 
-
-
 # GET sur les objets liés
 
 Ces requêtes permettent d'obtenir les enfants à partir de leur parent :
@@ -217,11 +212,11 @@ Ces requêtes permettent d'obtenir les enfants à partir de leur parent :
 
 **/housenumber?parent={id}** : renvoie les housenumbers ayant pour groupe principal le groupe d'identifiant {id} (relation parent)
 
-	Ex : /housenumber?parent=ban-group-83b206e1b4da4f4ca5778ee30fe0dead
+	http://rks0911w262.ign.fr:5959/housenumber?parent=ban-group-83b206e1b4da4f4ca5778ee30fe0dead
 
 **/housenumber?ancestors={id}** : renvoie les housenumbers ayant pour groupe secondaire le groupe d'identifiant {id} (relation ancestors)
 
-	Ex : /housenumber?ancestors=ban-group-83b206e1b4da4f4ca5778ee30fe0dead
+	http://rks0911w262.ign.fr:5959/housenumber?ancestors=ban-group-83b206e1b4da4f4ca5778ee30fe0dead
 
 **/position?housenumber={champ}:{valeur}** : renvoie les positions liées au housenumber ayant le {champ}={valeur}
 
