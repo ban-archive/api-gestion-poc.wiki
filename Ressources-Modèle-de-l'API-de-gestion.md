@@ -14,8 +14,26 @@ Le modèle comprend les ressources principales suivantes :
 
 Une adresse est au final représentée par la composition de ces différents éléments.
 
-#Attributs spécifiques des ressources principales
+#Champs spécifiques des ressources principales
 
+## Municipality
+
+Champs|Type|Description|Liste de valeurs possibles               
+:-----|:---|:----------|--------------------------
+name|varchar(200)|Nom
+alias|varchar(255)[]|Autres noms
+insee|varchar(5)|Code insee
+siren|varchar(9)|Code siren de la commune
+
+## PostCode
+
+Champs|Type|Description|Liste de valeurs possibles               
+:-----|:---|:----------|--------------------------
+name|varchar(200)|Nom
+alias|varchar(255)[]|Autres noms
+code|varchar(255)|Code postal
+municipality_id|varchar(50)|Lien vers la municipality
+                 
 
 
 
