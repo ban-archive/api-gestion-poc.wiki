@@ -1,5 +1,5 @@
 # Généralités sur l'API de gestion BAN
-L'API de gestion de la BAN permet de lire / créer / modifier les objets de la Base Adresse Nationale. Les **différentes ressources** disponibles sont décrites sur la page [ressources de l'API](doc_modele_api.md). Celles-ci sont soit des municipalities (communes), des postcodes (codes postaux), des groupes (voies/lieux-dits), des housenumbers (numéros dans une voie/lieu-dit) ou des positions (géométries ponctuelles du numéro)
+L'API de gestion de la BAN permet de lire / créer / modifier les objets de la Base Adresse Nationale. Les **différentes ressources** disponibles sont décrites sur la page [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion). Celles-ci sont soit des municipalities (communes), des postcodes (codes postaux), des groupes (voies/lieux-dits), des housenumbers (numéros dans une voie/lieu-dit) ou des positions (géométries ponctuelles du numéro)
 
 L'API de gestion de la BAN est une **API REST**, dont l'utilisation est soumise à des **CGU** (cf ???). Un **token** est nécessaire (cf chapitre token).   
 
@@ -27,7 +27,7 @@ Ensuite le token est à placer dans le header de la requête http de la façon s
 - Champ "Authorization"
 - Valeur "Bearer xxx"
 
-Chaque token est associé à un profil permettant de lire/écrire/modifier un ensemble de ressources (cf [ressources de l'API](doc_modele_api.md))
+Chaque token est associé à un profil permettant de lire/écrire/modifier un ensemble de ressources (cf [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion))
 
 
 # Retour de l'API 
@@ -44,7 +44,7 @@ En retour, on obtient :
 	- 422 (Echec : la ressource à créer n'est pas conforme)
 	
 
-- **les objets en json** (cf [ressources de l'API](doc_modele_api.md) pour une description des différents champs de chaque ressource)
+- **les objets en json** (cf [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion) pour une description des différents champs de chaque ressource)
 
 
 + soit une collection d'objets : (exemple pour http://rks0911w262.ign.fr:5959/municipality )   
