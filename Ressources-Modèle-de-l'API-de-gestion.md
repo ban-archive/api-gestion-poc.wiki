@@ -1,16 +1,13 @@
-# Schéma simplifié des ressources principales
-![](https://github.com/odorie/files/blob/master/ban/modele/modele_main_ressources.png)
-
-
 #Ressources principales
+![](https://github.com/odorie/files/blob/master/ban/modele/modele_main_ressources.png)
 
 Le modèle comprend les ressources principales suivantes :
 
 - __housenumber__ définit une adresse logique (numéro, ordinal (bis, ter, A, B …) …) et est la classe centrale du modèle
-- __group__ permet de modéliser les regroupements d'adresses, typiquement les voies, les lieux-dits, quartier, ancienne commune…. Un « HouseNumber » a un groupe principal parent_id (relation [n 1]) et éventuellement des groupes secondaires (la relation Hn\_group\_through  [n m] )
-- __postcode__ définit les codes postaux. Un « HouseNumber » a un « Postcode » postcode_id (relation [n 1]). Attention dans la BAN, les codes postaux sont découpés aux communes
-- __municipality__ définit les communes. Un « PostCode » et un « Group » ont une « Municipality » municipality_id (relation [n 1])
-- __position__ précise la localisation physique d’une adresse. Elle peut aussi contenir des informations complémentaires (source de la donnée, type de localisation (« Bâtiment », « Entrée »…).   C’est la seule classe géométrique du modèle. Un « HouseNumber » peut avoir 0 ou n positions
+- __group__ permet de modéliser les regroupements d'adresses, typiquement les voies, les lieux-dits, quartier, ancienne commune…. Un « HouseNumber » a un groupe principal et éventuellement des groupes secondaires (relation Hn\_group\_through )
+- __postcode__ définit les codes postaux. Un « HouseNumber » a un « Postcode ». Attention dans la BAN, les codes postaux sont découpés aux communes
+- __municipality__ définit les communes. Un « PostCode » et un « Group » sont liés à une « Municipality ».
+- __position__ précise la localisation physique d’une adresse. Elle peut aussi contenir des informations complémentaires (source de la donnée, type de localisation (« Entrance», « Building »…) et un nom ).   C’est la seule classe géométrique du modèle. Un « HouseNumber » peut avoir 0 ou n positions de sources différentes. Une position peut avoir des positions filles. Par exemple une position "Entrance" précisant l'entrée principale d'une propriété pourra avoir des positions filles de type "building" précisant chaque bâtiment de la propriété.
 
 Une adresse est au final représentée par la composition de ces différents éléments.
 
@@ -18,8 +15,8 @@ Une adresse est au final représentée par la composition de ces différents él
 
 ## Municipality
 
-Champs|Type|Description|Liste de valeurs possibles               
-:-----|:---|:----------|--------------------------
+Champs|Type|Description            
+:-----|:---|:----------
 name|varchar(200)|Nom
 alias|varchar(255)[]|Autres noms
 insee|varchar(5)|Code insee
@@ -28,8 +25,8 @@ postcodes|varchar[50]()|Liste des postcodes liés à la municipality
 
 ## PostCode
 
-Champs|Type|Description|Liste de valeurs possibles               
-:-----|:---|:----------|--------------------------
+Champs|Type|Description              
+:-----|:---|:----------
 name|varchar(200)|Nom
 alias|varchar(255)[]|Autres noms
 code|varchar(255)|Code postal
@@ -55,8 +52,8 @@ municipality_id|varchar(50)|Lien vers la municipality
                 
 ## Housenumber
 
-Champs|Type|Description|Liste de valeurs possibles               
-:-----|:---|:----------|--------------------------
+Champs|Type|Description               
+:-----|:---|:----------
 number|varchar(16)|Numéro
 ordinal|varchar(16)|Extension ("BIS", "A" ...)
 cia|varchar(100)|Clé d’interopérabilité du house number (concaténation du code insee, du code rivoli de la voie/lieu-dit, du numéro et de l’extension)
@@ -71,7 +68,7 @@ postcode|varchar(50)|Lien vers le postcode
 Champs|Type|Description|Liste de valeurs possibles               
 :-----|:---|:----------|--------------------------
 center|Point|Géométrie ponctuelle de l'adresse en WGS84
-name|varchar(200)|Complément d'adressage|Par exemple "Entrée A", "Résidence des fleurs" ...
+name|varchar(200)|Complément d'adressage (Par exemple "Entrée A", "Résidence des fleurs" ...)|
 source|varchar(64)|Source de la donnée
 kind|varchar(64)|Type de la localisation géométrique de la position|entrance : identifie le point d'accès principal à une enceinte ouverte ou fermée, un groupe de bâtiments, un terrain
     |           |                                                  |building : identifie un bâtiment ou une partie de bâtiment.
@@ -93,3 +90,18 @@ comment|text|Commentaire
 ign|varchar(24)|Identifiant ign
 parent|varchar(50)|Lien vers la position mère
 housenumber|varchar(50)|Lien vers le housenumber
+
+# Autres champs communs aux ressources principales
+Chaque ressource possède en plus les champs suivants :
+
+Champs|Type|Description              
+:-----|:---|:----------
+id|varchar(50)|Identifiant composé de 3 parties : "ban", un acronyme représentant la ressource, un uuid. Exemple ban-municipality-65e742d51c534d49a45fd7cdf7425572
+attributes|hstore|Liste de clé-valeur pour stocker de façon souple différents types d'informations
+version|integer|Version de l'objet. Lors de la création de l'objet ce champ vaut 1. Puis à la première modification de l’objet, celui-ci passe à 2 
+created_at|timestamp with time zone|date à laquelle l'objet a été créé
+created_by_id|objet session|session qui a créé l'objet (avec son identifiant, le nom du client, le nom de l'utilisateur)
+modified_at|timestamp with time zone|date à laquelle l'objet a été modifiée pour la dernière fois
+modified_by_id|objet session|session qui a modifié l'objet pour la dernière fois
+ 
+municipality|varchar(50)|Lien vers la municipality
