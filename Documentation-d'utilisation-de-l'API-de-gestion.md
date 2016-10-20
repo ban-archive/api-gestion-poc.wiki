@@ -79,6 +79,7 @@ En retour, on obtient :
 		}
 	...
 	}
+
 ````
 
      - soit un objet : (exemple pour http://<serveur-api-ban>/municipality/ban-municipality-11e80cc7e7d44e478cf5abad72b6a511)
