@@ -1,4 +1,5 @@
 #Ressources principales
+![](https://github.com/odorie/files/blob/master/ban/modele/modele_main_ressources.png)
 
 Le modèle comprend les ressources principales suivantes :
 
@@ -20,7 +21,6 @@ name|varchar(200)|Nom
 alias|varchar(255)[]|Autres noms
 insee|varchar(5)|Code insee
 siren|varchar(9)|Code siren de la commune
-postcodes|varchar[50]()|Liste des postcodes liés à la municipality
 
 ## PostCode
 
@@ -59,7 +59,7 @@ cia|varchar(100)|Clé d’interopérabilité du house number (concaténation du 
 laposte|varchar(10)|Identifiant poste
 ign|varchar(24)|Identifiant ign
 parent|varchar(50)|Lien vers le groupe principal
-ancestors|varchar(50)[]|Lien vers les groupes secondaires
+ancestors|varchar(50)[]|Liens vers les groupes secondaires
 postcode|varchar(50)|Lien vers le postcode
 
 ## Position
@@ -91,23 +91,93 @@ parent|varchar(50)|Lien vers la position mère
 housenumber|varchar(50)|Lien vers le housenumber
 
 # Autres champs communs aux ressources principales
-Chaque ressource possède en plus les champs suivants :
+Chaque objet possède en plus les champs suivants :
 
 Champs|Type|Description              
 :-----|:---|:----------
 id|varchar(50)|Identifiant composé de 3 parties : "ban", un acronyme représentant la ressource, un uuid. Exemple ban-municipality-65e742d51c534d49a45fd7cdf7425572
 attributes|hstore|Liste de clé-valeur pour stocker de façon souple différents types d'informations
 version|integer|Version de l'objet. Lors de la création de l'objet ce champ vaut 1. Puis à la première modification de l’objet, celui-ci passe à 2...
-created_at|timestamp with time zone|date à laquelle l'objet a été créé
-created_by_id|objet session|session qui a créé l'objet (avec son identifiant, le nom du client, le nom de l'utilisateur)
-modified_at|timestamp with time zone|date à laquelle l'objet a été modifiée pour la dernière fois
-modified_by_id|objet session|session qui a modifié l'objet pour la dernière fois
+created_at|timestamp with time zone|Date à laquelle l'objet a été créé
+created_by_id|objet session|Session qui a créé l'objet (avec son identifiant, le nom du client, le nom de l'utilisateur)
+modified_at|timestamp with time zone|Date à laquelle l'objet a été modifiée pour la dernière fois
+modified_by_id|objet session|Session qui a modifié l'objet pour la dernière fois
  
-municipality|varchar(50)|Lien vers la municipality
-
 # Les autres ressources
 
 ## Version
+Cette ressource contient les différentes versions d'un objet (sa création, ses différentes modifications, sa destruction éventuelle). Les champs sont les suivants :
+ 
+Champs|Type|Description              
+:-----|:---|:----------
+data|json|La version de l'objet en json
+flags|json|Les flags (validation) posés sur cette version de l'objet. Un flag comprend les champs suivants (un identifiant, un client, une session, une date)
+
+Exemple : la version 1 du groupe ban-group-a83a45832b1047309ac6dcae8f5585e7
+
+````
+{
+	"flags": [0]
+	"data": {
+		"laposte": null
+		"fantoir": "060010020"
+		"alias": null
+		"version": 1
+		"modified_at": "2016-10-18T17:20:15.280993+00:00"
+		"id": "ban-group-a83a45832b1047309ac6dcae8f5585e7"
+		"addressing": null
+		"ign": null
+		"kind": "way"
+		"name": "RTE D AIGLUN"
+		"municipality": "ban-municipality-8ca1bf423fef440eb53ffa90862131eb"
+		"attributes": {
+		"	source": "DGFIP/FANTOIR (2015-07)"
+		}
+		"created_at": "2016-10-18T17:20:15.280993+00:00"
+                ...
+	}
+}
+````
 
 
 ## Diff
+Cette ressource contient les évolutions (créations/modifications) effectuées sur les objets de la ban. Elle contient les champs suivants :
+
+Champs|Type|Description              
+:-----|:---|:----------
+ressource|varchar|La ressource concernée
+diff|json|Le différentiel entre les deux versions de l'objet
+old|json|L'ancienne version de l'objet
+new|json|La nouvelle version de l'objet
+
+Exemple : le diff d'un changement de nom (nom1 -> nom2 ) de la commune ban-municipality-e3cb056b3170495483638f5fe7c3a8cc
+
+````
+"resource": "municipality"
+"diff": {
+	"name": {
+		"new": "nom2"
+		"old": "nom1"
+	}
+}
+"old": {
+	"alias": null
+	"attributes": null
+	"name": "nom1"
+	"version": 2
+	"insee": "99999"
+	"id": "ban-municipality-e3cb056b3170495483638f5fe7c3a8cc"
+	"siren": null
+	...
+}
+
+"new": {
+	"alias": null
+	"attributes": null
+	"name": "nom2"
+	"version": 3
+	"insee": "99999"
+	"id": "ban-municipality-e3cb056b3170495483638f5fe7c3a8cc"
+	"siren": null
+	...
+}
