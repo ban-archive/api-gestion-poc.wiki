@@ -10,9 +10,11 @@ L'API permet d'envoyer **des requêtes de différents types**, détaillées dans
 - PUT / PATCH pour modifier complètement ou partiellement une ressource
 - DELETE pour marquer une ressource comme étant détruite (soft-delete)
 
-Une route diff permet d'obtenir un différentiel sur les dernières actions de création/modification d'objets.  
+Une route **diff** permet d'obtenir un différentiel sur les dernières actions de création/modification d'objets.  
 
-Il est aussi possible de valider une version d'un objet en lui mettant un flag.
+Les différentes **versions** successives d'un même objet de la BAN sont conservés en base et accessibles via l'API.
+
+Il est aussi possible de valider une version d'un objet en lui mettant un **flag**.
 
 En retour de ces différents requêtes, on obtient un code http et un ou n objets de la BAN en json (cf retour API).
 
