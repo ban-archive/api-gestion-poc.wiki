@@ -24,6 +24,7 @@ name|varchar(200)|Nom
 alias|varchar(255)[]|Autres noms
 insee|varchar(5)|Code insee
 siren|varchar(9)|Code siren de la commune
+postcodes|varchar[50]()|Liste des postcodes liés à la municipality
 
 ## PostCode
 
@@ -32,11 +33,10 @@ Champs|Type|Description|Liste de valeurs possibles
 name|varchar(200)|Nom
 alias|varchar(255)[]|Autres noms
 code|varchar(255)|Code postal
-municipality_id|varchar(50)|Lien vers la municipality
+municipality|varchar(50)|Lien vers la municipality
                  
 ## Group
 
---------------------------------------------------
 Champs|Type|Description|Liste de valeurs possibles               
 :-----|:---|:----------|--------------------------
 name|varchar(200)|Nom
@@ -52,8 +52,43 @@ fantoir|varchar(255)|code fantoir
 laposte|varchar(10)|identifiant poste
 ign|varchar(24)|identifiant ign
 municipality_id|varchar(50)|Lien vers la municipality
---------------------------------------------------                 
+                
+## Housenumber
 
+Champs|Type|Description|Liste de valeurs possibles               
+:-----|:---|:----------|--------------------------
+number|varchar(16)|Numéro
+ordinal|varchar(16)|Extension ("BIS", "A" ...)
+cia|varchar(100)|Clé d’interopérabilité du house number (concaténation du code insee, du code rivoli de la voie/lieu-dit, du numéro et de l’extension)
+laposte|varchar(10)|Identifiant poste
+ign|varchar(24)|Identifiant ign
+parent|varchar(50)|Lien vers le groupe principal
+ancestors|varchar(50)[]|Lien vers les groupes secondaires
+postcode|varchar(50)|Lien vers le postcode
+
+## Position
+
+Champs|Type|Description|Liste de valeurs possibles               
+:-----|:---|:----------|--------------------------
+center|Point|Géométrie ponctuelle de l'adresse en WGS84
+name|varchar(200)|Complément d'adressage|Par exemple "Entrée A", "Résidence des fleurs" ...
+source|varchar(64)|Source de la donnée
+kind|varchar(64)|Type de la localisation géométrique de la position|entrance : 
+    |           |                                                  |building : 
+    |           |                                                  |staircase : 
+    |           |                                                  |unit :
+    |           |                                                  |parcel :
+    |           |                                                  |segment :
+    |           |                                                  |utility :
+    |           |                                                  |postal :
+    |           |                                                  |area :
+    |           |                                                  |unknow :
+laposte|varchar(10)|Identifiant poste
+ign|varchar(24)|Identifiant ign
+parent|varchar(50)|Lien vers le groupe principal
+ancestors|varchar(50)[]|Lien vers les groupes secondaires
+postcode|varchar(50)|Lien vers le postcode
+                 
 
 ## municipality
 
