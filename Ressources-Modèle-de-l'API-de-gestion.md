@@ -73,17 +73,23 @@ Champs|Type|Description|Liste de valeurs possibles
 center|Point|Géométrie ponctuelle de l'adresse en WGS84
 name|varchar(200)|Complément d'adressage|Par exemple "Entrée A", "Résidence des fleurs" ...
 source|varchar(64)|Source de la donnée
-kind|varchar(64)|Type de la localisation géométrique de la position|entrance : 
-    |           |                                                  |building : 
-    |           |                                                  |staircase : 
-    |           |                                                  |unit :
-    |           |                                                  |parcel :
-    |           |                                                  |segment :
-    |           |                                                  |utility :
-    |           |                                                  |postal :
-    |           |                                                  |area :
-    |           |                                                  |unknow :
-laposte|varchar(10)|Identifiant poste
+kind|varchar(64)|Type de la localisation géométrique de la position|entrance : identifie le point d'accès principal à une enceinte ouverte ou fermée, un groupe de bâtiments, un terrain
+    |           |                                                  |building : identifie un bâtiment ou une partie de bâtiment.
+    |           |                                                  |staircase : identifie une cage d’escalier, en temps normal à l’intérieur d’un bâtiment
+    |           |                                                  |unit : identifie un logement ou une pièce à l’intérieur d’un bâtiment
+    |           |                                                  |parcel : identifie une parcelle cadastrale
+    |           |                                                  |segment : position dérivée du segment de la voie de rattachement.
+    |           |                                                  |utility : identifie un point d’accès technique (ex : local disposant d’organe de coupure eau, électricité, gaz, etc)
+    |           |                                                  |postal : identifie un point de délivrance postale (boîte aux lettres)
+    |           |                                                  |area : placé dans le lieu-dit
+    |           |                                                  |unknown : type inconnu
+positioning|varchar(32)|Méthode de positionnement|dgps : GPS différentiel
+           |           |                         |gps : GPS
+           |           |                         |imagery : saisie sur ortho ou autre
+           |           |                         |projection : projection du centre parcelle sur le tronçon linéaire représentant la rue
+           |           |                         |interpolation : placement par interpolation des numéros portés par le le tronçon linéaire représentant la rue 
+           |           |                         |other : autre méthode
+comment|text|Commentaire
 ign|varchar(24)|Identifiant ign
 parent|varchar(50)|Lien vers le groupe principal
 ancestors|varchar(50)[]|Lien vers les groupes secondaires
