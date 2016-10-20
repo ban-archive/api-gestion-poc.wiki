@@ -91,54 +91,5 @@ positioning|varchar(32)|Méthode de positionnement|dgps : GPS différentiel
            |           |                         |other : autre méthode
 comment|text|Commentaire
 ign|varchar(24)|Identifiant ign
-parent|varchar(50)|Lien vers le groupe principal
-ancestors|varchar(50)[]|Lien vers les groupes secondaires
-postcode|varchar(50)|Lien vers le postcode
-                 
-
-## municipality
-
-* name : lecture/écriture, not null
-* insee : lecture/écriture, unique, taille 5, not null, identifier
-* siren : lecture/écriture, unique, taille 9, identifier
-* alias : lecture/écriture
-
-### postcode
-
-* name : lecture/écriture, not null
-* code : lecture/écriture, not null
-* alias : lecture/écriture
-* municipality : lecture seule, not null, =municipality.id
-
-### group
-
-* name : lecture/écriture, not null
-* fantoir : lecture/écriture, unique, identifier
-* ign : lecture/écriture, unique, identifier
-* laposte : lecture/écriture, unique, identifier
-* kind : lecture/écriture, not null, (way, area)
-* alias : lecture/écriture
-* addressing : lecture/écriture, (classical, metric, linear, mixed, anarchical)
-* municipality : lecture seule, not null, =municipality.id
-### housenumber
-
-* number : lecture/écriture
-* ign : lecture/écriture, unique, identifier
-* cia : lecture/écriture, unique, identifier
-* laposte : lecture/écriture, unique, identifier
-* ordinal : lecture/écriture
-* source : lecture/écriture
-* parent : lecture seule, not null, =group.id
-* ancestors : lecture seule, =group.id
-* postcode : lecture seule, =postcode.id
-
-### position
-
-* source : lecture/écriture
-* positioning : lecture/écriture, not null, (dgpd, gpd, imagery, projection, interpolation, other)
-* kind : lecture/écriture, not null, (postal, entrance, building, staircase, unit, parcel, segment, utility, unknown)
-* center : lecture/écriture
-* ign : lecture/écriture, unique
-* comments : lecture/écriture
-* complement : lecture/écriture
-* housenumber : lecture seule, =housenumber.id
+parent|varchar(50)|Lien vers la position mère
+housenumber|varchar(50)|Lien vers le housenumber
