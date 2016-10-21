@@ -181,10 +181,12 @@ Exemple : le diff d'un changement de nom (nom1 -> nom2 ) de la commune ban-munic
 	"siren": null
 	...
 }
+````
 
 # Droit sur les ressources (état provisoire - proto-typage)
 Actuellement en phase de proto-typage toutes les ressources principales sont accessibles en lecture/écriture/modification/suppression dès que l'on a un token.
 Les diff et versions sont accessibles uniquement en lecture.
+
 Tous les champs des ressources principales sont accessibles en lecture/écriture sauf les champs suivants qui sont accessibles en lecture uniquement :
 - id
 - version
