@@ -46,7 +46,7 @@ En retour, on obtient :
 
 - **les objets en json** (cf [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion) pour une description des différents champs de chaque ressource)
 
-        -soit une collection d'objets : (exemple pour http://rks0911w262.ign.fr:5959/municipality )   
+        soit une collection d'objets : (exemple pour http://rks0911w262.ign.fr:5959/municipality )   
 
 ````
 	{
