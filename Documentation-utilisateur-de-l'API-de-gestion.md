@@ -281,7 +281,7 @@ Exemple :
 # DIFF
 
 **/diff** : permet d'obtenir la liste des opérations ayant créées ou modifiées des objets de la ban.
-Plus exactement, on récupère le type de l'opération, la ressource concernée, un différentiel des anciennes/nouvelles valeurs, l'état complet de l'objet nouveau. Cf [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion) pour un exemple.
+Plus exactement, on récupère le type de l'opération, la ressource concernée, un différentiel des anciennes/nouvelles valeurs, l'objet ancien et l'objet nouveau (cf [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion) pour plus de détails).
 
 # FLAG
 
