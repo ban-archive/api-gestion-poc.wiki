@@ -281,43 +281,7 @@ Exemple :
 # DIFF
 
 **/diff** : permet d'obtenir la liste des opérations ayant créées ou modifiées des objets de la ban.
-Plus exactement, on récupère le type de l'opération, la ressource concernée, un différentiel des anciennes/nouvelles valeurs, l'état complet de l'objet nouveau.
-
-
-	{
-	"total": 2
-	"collection": [2]
-		- 0:  {
-			"resource_pk": 36704
-			"increment": 1
-			"old": null
-			"resource": "municipality"
-			-"diff": {
-				-"name": {
-					"new": "commune de la ban"
-					"old": null
-				}
-				-"insee": {
-					"new": "99999"
-					"old": null
-				}
-			}
-			-"new": {
-				-"modified_by": {...}
-				"alias": null
-				"attributes": null
-				"modified_at": "2016-10-20T09:02:24.518114+00:00"
-				"created_by": {...}-
-				"name": "commune de la ban"
-				"version": 1
-				"insee": "99999"
-				"id": "ban-municipality-e3cb056b3170495483638f5fe7c3a8cc"
-				"siren": null
-				"created_at": "2016-10-20T09:02:24.518114+00:00"
-			}
-		-1 ...
-	  ]
-	}
+Plus exactement, on récupère le type de l'opération, la ressource concernée, un différentiel des anciennes/nouvelles valeurs, l'état complet de l'objet nouveau. Cf [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion) pour un exemple.
 
 # FLAG
 
