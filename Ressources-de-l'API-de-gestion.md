@@ -3,7 +3,7 @@
 
 Le modèle comprend les ressources principales suivantes :
 
-- __housenumber__ définit une adresse logique (numéro, ordinal (bis, ter, A, B …) …) et est la classe centrale du modèle
+- __housenumber__ définit une adresse logique (numéro, ordinal (bis, ter, A, B …) …). C'est la classe centrale du modèle
 - __group__ permet de modéliser les regroupements d'adresses, typiquement les voies, les lieux-dits, quartier, ancienne commune…. Un « HouseNumber » a un groupe principal et éventuellement des groupes secondaires (relation Hn\_group\_through )
 - __postcode__ définit les codes postaux. Un « HouseNumber » a un « Postcode ». Attention dans la BAN, les codes postaux sont découpés aux communes
 - __municipality__ définit les communes. Un « PostCode » et un « Group » sont liés à une « Municipality ».
