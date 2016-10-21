@@ -82,7 +82,7 @@ En retour, on obtient :
 
 ````
 
-+ soit un objet : (exemple pour http://rks0911w262.ign.fr:5959/municipality/ban-municipality-11e80cc7e7d44e478cf5abad72b6a511)
+  -- soit un objet : (exemple pour http://rks0911w262.ign.fr:5959/municipality/ban-municipality-11e80cc7e7d44e478cf5abad72b6a511)
 	   
 ````
 	{
