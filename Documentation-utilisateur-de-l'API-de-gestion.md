@@ -1,7 +1,7 @@
 # Généralités sur l'API de gestion BAN
 L'API de gestion de la BAN permet de lire / créer / modifier les objets de la Base Adresse Nationale. Les **différentes ressources** disponibles sont décrites sur la page [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion). Celles-ci sont soit des municipalities (communes), des postcodes (codes postaux), des groupes (voies/lieux-dits), des housenumbers (numéros dans une voie/lieu-dit) ou des positions (géométries ponctuelles du numéro)
 
-L'API de gestion de la BAN est une **API REST**, dont l'utilisation est soumise à des **CGU** (cf ???). Un **token** est nécessaire (cf chapitre token).   
+L'API de gestion de la BAN est une **API REST**, dont l'utilisation est soumise à des **CGU**. Un **token** est nécessaire.   
 
 L'API permet d'envoyer **des requêtes de différents types**, détaillées dans les chapitres suivants : 
 
@@ -12,15 +12,15 @@ L'API permet d'envoyer **des requêtes de différents types**, détaillées dans
 
 Une route **diff** permet d'obtenir un différentiel sur les dernières actions de création/modification d'objets.  
 
-Les différentes **versions** successives d'un même objet de la BAN sont conservés en base et accessibles via l'API.
+Les différentes **versions** successives d'un même objet de la BAN sont conservées en base et accessibles via l'API.
 
 Il est aussi possible de valider une version d'un objet en lui mettant un **flag**.
 
 En retour de ces différents requêtes, on obtient un code http et un ou n objets de la BAN en json (cf retour API).
 
 # Token / Droit
-Pour pouvoir utiliser l'API, il faut disposer d'un token.
-**TODO** renvoyer vers une page décrivant comment obtenir un token.
+Pour pouvoir utiliser l'API, il faut disposer d'un token 
+(**TODO** renvoyer vers une page décrivant comment obtenir un token).
 
 Ensuite le token est à placer dans le header de la requête http de la façon suivante (Exemple donné pour le token "xxx"):
 
@@ -47,7 +47,7 @@ En retour, on obtient :
 - **les objets en json** (cf [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion) pour une description des différents champs de chaque ressource)
 
 
-+ soit une collection d'objets : (exemple pour http://rks0911w262.ign.fr:5959/municipality )   
+-- soit une collection d'objets : (exemple pour http://rks0911w262.ign.fr:5959/municipality )   
 
 ````
 	{
