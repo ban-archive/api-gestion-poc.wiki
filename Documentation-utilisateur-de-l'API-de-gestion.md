@@ -288,6 +288,6 @@ Plus exactement, on récupère le type de l'opération, la ressource concernée,
 **/{ressource}/{id}/versions/{version}/flag** : valide ou enlève la validation de la version {version} de l'objet {id}.
 
 Le corps de la requête doit contenir le booléen status qui précise si c'est une validation ou le contraire :
-{"status":"true"}
+{"status": True}
 
 	http://rks0911w262.ign.fr:5959/group/ban-group-a83a45832b1047309ac6dcae8f5585e7/versions/4/flag
