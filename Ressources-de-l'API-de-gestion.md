@@ -1,5 +1,6 @@
 #Ressources principales
 ![](https://github.com/odorie/files/blob/master/ban/modele/modele_main_ressources.png)
+![diagrammesimplifie](https://cloud.githubusercontent.com/assets/23050425/20427125/bb2be3f4-ad82-11e6-92f0-4362f692815f.png)
 
 Le modèle comprend les ressources principales suivantes :
 
