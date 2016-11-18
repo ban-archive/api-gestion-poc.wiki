@@ -43,6 +43,11 @@ Un « PostCode » et un « Group » sont liés à une « Municipality ».
 
 ## PostCode
 
+La classe « Postcode » regroupe les codes postaux. 
+
+Les données de cette classe sont en lecture seule pour la plupart des utilisateurs, sauf pour La Poste qui peut créer/modifier ces codes postaux
+
+
 Champs|Type|Description              
 :-----|:---|:----------
 name|varchar(200)|Nom
