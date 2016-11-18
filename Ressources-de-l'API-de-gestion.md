@@ -1,7 +1,9 @@
 #Introduction
 
 Cette page décrit le modèle de données de la BAN (Base Adresse Nationale).
-
+Elle présente le schéma UML et une description sommaire des principales classes du modèle.
+Elle décrit ensuite les champs des différentes classes puis les champs communs.
+Elle présente également les autres classes du modèle, comme la classe Version qui contient les différentes versions d'un objet
 
 #Ressources principales
 ![diagrammesimplifie](https://cloud.githubusercontent.com/assets/23050425/20427125/bb2be3f4-ad82-11e6-92f0-4362f692815f.png)
