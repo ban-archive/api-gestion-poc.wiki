@@ -1,3 +1,8 @@
+#Introduction
+
+Cette page décrit le modèle de données de la BAN (Base Adresse Nationale).
+
+
 #Ressources principales
 ![diagrammesimplifie](https://cloud.githubusercontent.com/assets/23050425/20427125/bb2be3f4-ad82-11e6-92f0-4362f692815f.png)
 
