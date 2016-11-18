@@ -39,6 +39,8 @@ alias|varchar(255)[]|Autres noms
 insee|varchar(5)|Code insee
 siren|varchar(9)|Code siren de la commune
 
+Un « PostCode » et un « Group » sont liés à une « Municipality ».
+
 ## PostCode
 
 Champs|Type|Description              
