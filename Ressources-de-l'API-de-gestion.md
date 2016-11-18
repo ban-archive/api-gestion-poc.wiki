@@ -54,6 +54,13 @@ name|varchar(200)|Nom
 alias|varchar(255)[]|Autres noms
 code|varchar(255)|Code postal
 municipality|varchar(50)|Lien vers la municipality
+
+Un « HouseNumber » a un « Postcode ». 
+
+Attention dans la BAN, les codes postaux sont découpés aux communes. Par exemple, dans la réalité, le code postal « 01000 » comprend 2 communes : Bourg-en-Bresse (insee = 01053) et Saint-Denis-Lès-Bourg (insee = 01344). Dans la Ban, il y a 2 instances pour modéliser ce code postal : 
+
+* Postcode code =01000, name « BOURG-EN-BRESSE » pointant vers la commune de Bourg-en-Bresse.
+* Postcode code =01000, name « ST DENIS LES BOURG » pointant vers la commune de Saint-Denis-lès-Bourg
                  
 ## Group
 
