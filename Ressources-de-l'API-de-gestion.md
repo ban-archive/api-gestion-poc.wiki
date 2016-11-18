@@ -167,6 +167,8 @@ Les champs id, version, created_at, created_by_id, modified_at, modified_by_id s
 
 # Les autres ressources
 
+![diagramme_autres_ressources](https://cloud.githubusercontent.com/assets/23050425/20433996/3cbc9db4-ada6-11e6-9a39-9eb8d8b0c170.png)
+
 ## Version
 Cette ressource contient les différentes versions d'un objet (sa création, ses différentes modifications, sa destruction éventuelle). Les champs sont les suivants :
  
