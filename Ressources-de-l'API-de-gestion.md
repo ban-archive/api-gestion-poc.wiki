@@ -64,6 +64,8 @@ Attention dans la BAN, les codes postaux sont découpés aux communes. Par exemp
                  
 ## Group
 
+La classe « Group » permet de modéliser les regroupements d'adresses, typiquement les voies, les lieux-dits, quartier, ancienne commune…. 
+
 Champs|Type|Description|Liste de valeurs possibles               
 :-----|:---|:----------|--------------------------
 name|varchar(200)|Nom
@@ -80,6 +82,8 @@ laposte|varchar(10)|identifiant poste
 ign|varchar(24)|identifiant ign
 municipality_id|varchar(50)|Lien vers la municipality
                 
+Un « HouseNumber » a un groupe principal (relation « parent ») et éventuellement des groupes secondaires (relation « ancestor »)
+
 ## Housenumber
 
 Champs|Type|Description               
