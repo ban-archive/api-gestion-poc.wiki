@@ -86,6 +86,8 @@ Un « HouseNumber » a un groupe principal (relation « parent ») et éventuell
 
 ## Housenumber
 
+La classe « housenumber » définit une adresse logique (numéro, ordinal (bis, ter, A, B …) …). C'est la classe centrale du modèle
+
 Champs|Type|Description               
 :-----|:---|:----------
 number|varchar(16)|Numéro
@@ -96,6 +98,18 @@ ign|varchar(24)|Identifiant ign
 parent|varchar(50)|Lien vers le groupe principal
 ancestors|varchar(50)[]|Liens vers les groupes secondaires
 postcode|varchar(50)|Lien vers le postcode
+
+Une « Position » pointe vers un « HouseNumber ».
+
+Un « HouseNumber » a un groupe principal (champ « parent ») et éventuellement des groupes secondaires (champ « ancestors »).
+
+Considérons l’exemple suivant : le numéro 1 de la rue des pétunias dans le lotissement des fleurs.
+
+Dans ce cas, dans la BAN, le « Housenumber » 1 pointera vers le groupe « Rue des Pétunias » via la relation « parent » (groupe principal). Il pointera via la relation ancestors (groupe secondaire) vers le groupe « Lotissement des Fleurs ». 
+
+La BAN contient des numéros en 0, 5000, 9000 : il s’agit la plupart du temps de numéro inconnu (numéros donnés souvent par la DGFIP)
+
+La BAN contient des « Housenumber » dont le numéro est vide. Par exemple, Il y a un numéro vide sur les groupes ne contenant pas de « Housenumber » pour faire le lien entre le « Group » et le « Postcode ».
 
 ## Position
 
