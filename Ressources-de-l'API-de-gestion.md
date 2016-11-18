@@ -26,6 +26,12 @@ Une adresse est au final représentée par la composition de ces différents él
 
 ## Municipality
 
+La classe « Municipality » regroupe les communes. 
+
+Ces données proviennent principalement du Code Officiel  Géographique (COG) publié par l’INSEE.
+
+Les données de cette classe sont en lecture seule pour la plupart des utilisateurs.
+
 Champs|Type|Description            
 :-----|:---|:----------
 name|varchar(200)|Nom
