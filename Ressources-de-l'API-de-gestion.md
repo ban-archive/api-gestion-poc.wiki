@@ -102,6 +102,9 @@ parent|varchar(50)|Lien vers la position mère
 housenumber|varchar(50)|Lien vers le housenumber
 
 # Autres champs communs aux ressources principales
+
+Les principales clasees du modèle dérivent toutes d'une classe que nous appellerons "Ressource"
+
 Chaque objet possède en plus les champs suivants :
 
 Champs|Type|Description              
@@ -114,6 +117,8 @@ created_by_id|objet session|Session qui a créé l'objet (avec son identifiant, 
 modified_at|timestamp with time zone|Date à laquelle l'objet a été modifiée pour la dernière fois
 modified_by_id|objet session|Session qui a modifié l'objet pour la dernière fois
  
+Les champs id, version, created_at, created_by_id, modified_at, modified_by_id sont relatives à la vie des objets de la BAN. Ils sont remplis et modifiés par l'API de la BAN. L'utilisateur n'y accède qu'en lecture seule.
+
 # Les autres ressources
 
 ## Version
