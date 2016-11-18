@@ -113,6 +113,8 @@ La BAN contient des « Housenumber » dont le numéro est vide. Par exemple, Il 
 
 ## Position
 
+La classe « Position » précise la localisation physique d’une adresse. C’est la seule classe du modèle à posséder une géométrie. Des champs (center, kind, positioning) précisent cette localisation géométrique. Le champ « name » permet de donner un nom à une position (Exemple « Escalier A »). Une position peut ne pas avoir de géométrie. Il convient alors de lui donner un nom.
+
 Champs|Type|Description|Liste de valeurs possibles               
 :-----|:---|:----------|--------------------------
 center|Point|Géométrie ponctuelle de l'adresse en WGS84
@@ -139,9 +141,15 @@ ign|varchar(24)|Identifiant ign
 parent|varchar(50)|Lien vers la position mère
 housenumber|varchar(50)|Lien vers le housenumber
 
+Un « HouseNumber » peut avoir 0 ou n positions. 
+
+Un « HouseNumber » peut ne pas avoir de positions, lorsque, par exemple, ni la commune, ni la DGFIP, ni l’IGN n’ont fourni de géométrie pour un numéro particulier que La Poste a indiqué.
+
+Un « HouseNumber » peut avoir plusieurs positions par exemple lorsque n organismes différents ont une géométrie pour ce numéro.
+
 # Autres champs communs aux ressources principales
 
-Les principales clasees du modèle dérivent toutes d'une classe que nous appellerons "Ressource"
+Les principales classes du modèle dérivent toutes d'une classe que nous appellerons "Ressource"
 
 Chaque objet possède en plus les champs suivants :
 
