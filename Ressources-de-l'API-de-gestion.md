@@ -145,7 +145,7 @@ Un « HouseNumber » peut avoir 0 ou n positions.
 
 Un « HouseNumber » peut ne pas avoir de positions, lorsque, par exemple, ni la commune, ni la DGFIP, ni l’IGN n’ont fourni de géométrie pour un numéro particulier que La Poste a indiqué.
 
-Un « HouseNumber » peut avoir plusieurs positions par exemple lorsque n organismes différents ont une géométrie pour ce numéro.
+Un « HouseNumber » peut avoir plusieurs positions par exemple lorsque n organismes différents ont une géométrie pour ce numéro. Ces positions peuvent être de même « kind » ou non. 
 
 # Autres champs communs aux ressources principales
 
