@@ -165,6 +165,7 @@ Une position peut être nommé par exemple « Escalier A », « Résidence des F
 Illustration|Commentaire
 :-----------|:----------
 ![ex2](https://cloud.githubusercontent.com/assets/23050425/20599949/598489d4-b251-11e6-988e-d7209e11cc50.png)|Dans cet exemple, le « Group » « Rue des Jonquilles » contient 3 « Housenumber » : les numéros 1, 2 et 3. L’ensemble appartient à la cité des Fleurs. La cité des Fleurs a donc sa place dans la classe « Group ». Les 3 « Housenumber » pointeront vers le groupe « Cité des Fleurs » via la relation ancestor (groupe secondaire). Le champ « name » des « Positions » ne sera pas utilisé.
+![ex3](https://cloud.githubusercontent.com/assets/23050425/20600096/2495476c-b252-11e6-98fd-08d3a74cda23.png)|Dans cet exemple, le numéro 1 de la rue de l’océan permet d’accéder à un ensemble de 3  résidences nommées. Une position est à placer à l’entrée principale de la propriété. 3 autres positions sont à placer sur chaque résidence avec le champ « Name » précisant le nom de chaque résidence.
 
 
 # Autres champs communs aux ressources principales
