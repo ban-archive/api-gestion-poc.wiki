@@ -149,11 +149,11 @@ Un « HouseNumber » peut avoir plusieurs positions par exemple lorsque n organi
 
 ### Exemple
 
-Illustration | Commentaire
-:------------|:------------
-![ex1](https://cloud.githubusercontent.com/assets/23050425/20599553/ea655e2c-b24e-11e6-8515-b3cda61a1a36.png)|Dans cet exemple, les positions sont représentées par des points noirs. On voit que chaque numéro possède 2 positions : 
-: * Une position de source « DGFIP BANO » plutôt proche du bâtiment. 
-: * Une position de source « IGN » au niveau de l’entrée principale de la propriété et proche de la rue
+![ex1](https://cloud.githubusercontent.com/assets/23050425/20599553/ea655e2c-b24e-11e6-8515-b3cda61a1a36.png)
+
+Dans cet exemple, les positions sont représentées par des points noirs. On voit que chaque numéro possède 2 positions : 
+* Une position de source « DGFIP BANO » plutôt proche du bâtiment. 
+* Une position de source « IGN » au niveau de l’entrée principale de la propriété et proche de la rue
 
 
 # Autres champs communs aux ressources principales
