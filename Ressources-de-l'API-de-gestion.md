@@ -147,11 +147,17 @@ Un « HouseNumber » peut ne pas avoir de positions, lorsque, par exemple, ni la
 
 Un « HouseNumber » peut avoir plusieurs positions par exemple lorsque n organismes différents ont une géométrie pour ce numéro. Ces positions peuvent être de même « kind » ou non. 
 
+### Exemple
+
+Illustration | Commentaire
+:------------|------------
+
+
 # Autres champs communs aux ressources principales
 
 Les principales classes du modèle dérivent toutes d'une classe que nous appellerons "Ressource"
 
-Chaque objet possède en plus les champs suivants :
+Chaque objet possède en plus les champs suivants : 
 
 Champs|Type|Description              
 :-----|:---|:----------
