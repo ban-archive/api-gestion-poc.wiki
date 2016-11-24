@@ -141,13 +141,14 @@ ign|varchar(24)|Identifiant ign
 parent|varchar(50)|Lien vers la position mère
 housenumber|varchar(50)|Lien vers le housenumber
 
+
+### Exemple 1
+
 Un « HouseNumber » peut avoir 0 ou n positions. 
 
 Un « HouseNumber » peut ne pas avoir de positions, lorsque, par exemple, ni la commune, ni la DGFIP, ni l’IGN n’ont fourni de géométrie pour un numéro particulier que La Poste a indiqué.
 
 Un « HouseNumber » peut avoir plusieurs positions par exemple lorsque n organismes différents ont une géométrie pour ce numéro.
-
-### Exemple 1
 
 ![ex1](https://cloud.githubusercontent.com/assets/23050425/20599553/ea655e2c-b24e-11e6-8515-b3cda61a1a36.png)
 
@@ -159,13 +160,11 @@ Ces positions peuvent être de même « kind » ou non. Dans l’exemple précé
 
 ### Exemple 2
 
-![ex2](https://cloud.githubusercontent.com/assets/23050425/20599949/598489d4-b251-11e6-988e-d7209e11cc50.png)
+Une position peut être nommé par exemple « Escalier A », « Résidence des Fleurs » … Ce champ correspond en partie à la notion de complément d’adressage dans les données de La Poste. Cependant tous les compléments d’adressage de La Poste ne sont pas stockés dans le champ « name » de Position. Les compléments représentant des groupes de « Housenumber » comme par exemple les lotissements, certaines résidences, les domaines, cités …, ont plutôt leur place dans la classe « Group ».
 
-Dans cet exemple, le « Group » « Rue des Jonquilles » contient 3 « Housenumber » : les numéros 1, 2 et 3. L’ensemble appartient à la cité des Fleurs.
-
-La cité des Fleurs a donc sa place dans la classe « Group ». Les 3 « Housenumber » pointeront vers le groupe « Cité des Fleurs » via la relation ancestor (groupe secondaire).
-
-Le champ « name » des « Positions » ne sera pas utilisé.
+Illustration|Commentaire
+:-----------|:----------
+![ex2](https://cloud.githubusercontent.com/assets/23050425/20599949/598489d4-b251-11e6-988e-d7209e11cc50.png)|Dans cet exemple, le « Group » « Rue des Jonquilles » contient 3 « Housenumber » : les numéros 1, 2 et 3. L’ensemble appartient à la cité des Fleurs. La cité des Fleurs a donc sa place dans la classe « Group ». Les 3 « Housenumber » pointeront vers le groupe « Cité des Fleurs » via la relation ancestor (groupe secondaire). Le champ « name » des « Positions » ne sera pas utilisé.
 
 
 # Autres champs communs aux ressources principales
