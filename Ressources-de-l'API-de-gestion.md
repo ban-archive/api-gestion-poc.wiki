@@ -176,6 +176,14 @@ Ceci permet de modéliser une hiérarchie entre les positions, comme dans l’ex
 
 ![ex5](https://cloud.githubusercontent.com/assets/23050425/20600252/f3ea9ada-b252-11e6-97fb-8b8a6c61332b.png)
 
+Dans cet exemple, le numéro 1 de la rue de l’Océan, permet d’accéder à la résidence Surcouf, qui possèdent plusieurs entrées.
+
+Dans la BAN, on peut modéliser cette hiérarchie de positions en créant :
+* 1 position de kind « entrance » à l’entrée principale de la propriété
+* 1 position de kind « building » et de name « Résidence Surcouf » ayant pour parent la position précédente
+* 3 positions de kind « staircase » ayant pour parent la position précédente et pour « name » le nom de chaque entrée.
+
+
 # Autres champs communs aux ressources principales
 
 Les principales classes du modèle dérivent toutes d'une classe que nous appellerons "Ressource"
