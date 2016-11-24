@@ -168,6 +168,14 @@ Illustration|Commentaire
 ![ex3](https://cloud.githubusercontent.com/assets/23050425/20600096/2495476c-b252-11e6-98fd-08d3a74cda23.png)|Dans cet exemple, le numéro 1 de la rue de l’océan permet d’accéder à un ensemble de 3  résidences nommées. Une position est à placer à l’entrée principale de la propriété. 3 autres positions sont à placer sur chaque résidence avec le champ « Name » précisant le nom de chaque résidence.
 ![ex4](https://cloud.githubusercontent.com/assets/23050425/20600191/a19369ec-b252-11e6-94e3-7bdbb3431683.png)| Dans cet exemple, le numéro 1 de la rue de l’océan permet d’accéder à un grand bâtiment possédant plusieurs entrées nommées. Une position est à placer à l’entrée principale de la propriété. 3 autres positions sont à placer sur chaque entrée avec le champ « Name » précisant le nom de l’entrée.
 
+### Exemple 3
+
+La relation « parent » permet de lier une position « fille » a une position « parente ».
+
+Ceci permet de modéliser une hiérarchie entre les positions, comme dans l’exemple suivant : 
+
+![ex5](https://cloud.githubusercontent.com/assets/23050425/20600252/f3ea9ada-b252-11e6-97fb-8b8a6c61332b.png)
+
 # Autres champs communs aux ressources principales
 
 Les principales classes du modèle dérivent toutes d'une classe que nous appellerons "Ressource"
