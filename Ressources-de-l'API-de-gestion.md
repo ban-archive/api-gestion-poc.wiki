@@ -151,7 +151,8 @@ Un « HouseNumber » peut avoir plusieurs positions par exemple lorsque n organi
 
 Illustration | Commentaire
 :------------|------------
-![ex1](https://cloud.githubusercontent.com/assets/23050425/20599324/ca7d779e-b24d-11e6-9412-d3ebd807f509.png){:width=200px}|Dans cet exemple, les positions sont représentées par des points noirs. On voit que chaque numéro possède 2 positions : 
+![ex1](https://cloud.githubusercontent.com/assets/23050425/20599553/ea655e2c-b24e-11e6-8515-b3cda61a1a36.png)
+|Dans cet exemple, les positions sont représentées par des points noirs. On voit que chaque numéro possède 2 positions : 
 
 # Autres champs communs aux ressources principales
 
