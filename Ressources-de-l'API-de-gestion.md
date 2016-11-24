@@ -145,15 +145,27 @@ Un « HouseNumber » peut avoir 0 ou n positions.
 
 Un « HouseNumber » peut ne pas avoir de positions, lorsque, par exemple, ni la commune, ni la DGFIP, ni l’IGN n’ont fourni de géométrie pour un numéro particulier que La Poste a indiqué.
 
-Un « HouseNumber » peut avoir plusieurs positions par exemple lorsque n organismes différents ont une géométrie pour ce numéro. Ces positions peuvent être de même « kind » ou non. 
+Un « HouseNumber » peut avoir plusieurs positions par exemple lorsque n organismes différents ont une géométrie pour ce numéro.
 
-### Exemple
+### Exemple 1
 
 ![ex1](https://cloud.githubusercontent.com/assets/23050425/20599553/ea655e2c-b24e-11e6-8515-b3cda61a1a36.png)
 
 Dans cet exemple, les positions sont représentées par des points noirs. On voit que chaque numéro possède 2 positions : 
 * Une position de source « DGFIP BANO » plutôt proche du bâtiment. 
 * Une position de source « IGN » au niveau de l’entrée principale de la propriété et proche de la rue
+
+Ces positions peuvent être de même « kind » ou non. Dans l’exemple précédent, elles sont par exemple toutes de kind « entrance ».
+
+### Exemple 2
+
+![ex2](https://cloud.githubusercontent.com/assets/23050425/20599949/598489d4-b251-11e6-988e-d7209e11cc50.png)
+
+Dans cet exemple, le « Group » « Rue des Jonquilles » contient 3 « Housenumber » : les numéros 1, 2 et 3. L’ensemble appartient à la cité des Fleurs.
+
+La cité des Fleurs a donc sa place dans la classe « Group ». Les 3 « Housenumber » pointeront vers le groupe « Cité des Fleurs » via la relation ancestor (groupe secondaire).
+
+Le champ « name » des « Positions » ne sera pas utilisé.
 
 
 # Autres champs communs aux ressources principales
