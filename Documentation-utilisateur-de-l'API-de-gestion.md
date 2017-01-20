@@ -144,7 +144,7 @@ Remarques préalables:
 
 **/{ressource}/{champ}:{valeur}** : renvoie l'object de la {ressource} ayant l'attribut {champ}={valeur}. Ne fonctionne que si le {champ} est un identifiant.
 
-	http://rks0911w262.ign.fr:5959/municipality/insee=24335
+	http://rks0911w262.ign.fr:5959/municipality/insee:24335
 
 ## Affichage des objets liés
 
