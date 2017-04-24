@@ -8,8 +8,8 @@
 **BAN Team:**
 -[CR_BAN_Team_20170307.pdf](https://github.com/BaseAdresseNationale/ban/files/952063/CR_BAN_Team_20170307.pdf)
 -[CR_BAN_Team_20170207.pdf](https://github.com/BaseAdresseNationale/ban/files/952062/CR_BAN_Team_20170207.pdf)
-- [CR_BAN_Team_20161213.pdf](https://github.com/BaseAdresseNationale/ban/files/952061/CR_BAN_Team_20161213.pdf)
-- [CR_BAN_Team_20161108.pdf](https://github.com/BaseAdresseNationale/ban/files/952059/CR_BAN_Team_20161108.pdf)
+-[CR_BAN_Team_20161213.pdf](https://github.com/BaseAdresseNationale/ban/files/952061/CR_BAN_Team_20161213.pdf)
+-[CR_BAN_Team_20161108.pdf](https://github.com/BaseAdresseNationale/ban/files/952059/CR_BAN_Team_20161108.pdf)
 -[CR_BAN_Team_20161018.pdf](https://github.com/BaseAdresseNationale/ban/files/952056/CR_BAN_Team_20161018.pdf)
 -[CR_BAN_Team_20160920.pdf](https://github.com/BaseAdresseNationale/ban/files/952049/CR_BAN_Team_20160920.pdf)
 -[CR_BAN_Team_20160912.pdf](https://github.com/BaseAdresseNationale/ban/files/952048/CR_BAN_Team_20160912.pdf)
