@@ -71,7 +71,7 @@ Champs|Type|Description|Liste de valeurs possibles
 name|varchar(200)|Nom
 alias|varchar(255)[]|Autres noms
 kind|varchar(64)|Type du groupe|area : lieu-dit
-    |           |              |way : voie
+ a   |           |              |way : voie
 adressing|varchar(16)|Type d'adressage|anarchical : les numéros de la voie ne sont pas ordonnés
          |           |                |classical : un côté de la rue porte des numéros pairs, l’autre des numéros impairs. Les numéros sont ordonnés
          |           |                |linear : les numéros sont ordonnés le long de chaque côté de la rue, mais sans distinction pair ou impair.
