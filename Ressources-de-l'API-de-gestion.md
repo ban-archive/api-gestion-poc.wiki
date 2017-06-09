@@ -71,12 +71,12 @@ Champs|Type|Description|Liste de valeurs possibles
 name|varchar(200)|Nom
 alias|varchar(255)[]|Autres noms
 kind|varchar(64)|Type du groupe|area : lieu-dit
- -   |      -     |       -       |way : voie
+  "  |           |              |way : voie
 adressing|varchar(16)|Type d'adressage|anarchical : les numéros de la voie ne sont pas ordonnés
-    -     |        -   |        -        |classical : un côté de la rue porte des numéros pairs, l’autre des numéros impairs. Les numéros sont ordonnés
-     -    |     -      |      -          |linear : les numéros sont ordonnés le long de chaque côté de la rue, mais sans distinction pair ou impair.
-      -   |        -   |           -     |metric : les numéros correspondent à la distance entre leurs positions et le point origine de la rue.
-     -    |      -     |         -       |mixed : la rue comporte 2 types d'adressages différents
+    "     |           |                |classical : un côté de la rue porte des numéros pairs, l’autre des numéros impairs. Les numéros sont ordonnés
+         |           |                |linear : les numéros sont ordonnés le long de chaque côté de la rue, mais sans distinction pair ou impair.
+         |           |                |metric : les numéros correspondent à la distance entre leurs positions et le point origine de la rue.
+         |           |                |mixed : la rue comporte 2 types d'adressages différents
 fantoir|varchar(255)|code fantoir
 laposte|varchar(10)|identifiant poste
 ign|varchar(24)|identifiant ign
