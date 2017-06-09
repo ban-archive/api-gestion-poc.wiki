@@ -131,11 +131,11 @@ kind|varchar(64)|Type de la localisation géométrique de la position|entrance :
  ||||area : placé dans le lieu-dit
  ||||unknown : type inconnu
 positioning|varchar(32)|Méthode de positionnement|dgps : GPS différentiel
-   -        |           |                         |gps : GPS
-   -        |           |                         |imagery : saisie sur ortho ou autre
-   -        |           |                         |projection : projection du centre parcelle sur le tronçon linéaire représentant la rue
-    -       |           |                         |interpolation : placement par interpolation des numéros portés par le le tronçon linéaire représentant la rue 
-    -       |           |                         |other : autre méthode
+ ||||gps : GPS
+ ||||imagery : saisie sur ortho ou autre
+ ||||projection : projection du centre parcelle sur le tronçon linéaire représentant la rue
+ ||||interpolation : placement par interpolation des numéros portés par le le tronçon linéaire représentant la rue 
+ ||||other : autre méthode
 comment|text|Commentaire
 ign|varchar(24)|Identifiant ign
 parent|varchar(50)|Lien vers la position mère
