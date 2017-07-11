@@ -1,7 +1,7 @@
 # Généralités sur l'API de gestion BAN
-L'API de gestion de la BAN permet de lire / créer / modifier les objets de la Base Adresse Nationale. Les **différentes ressources** disponibles sont décrites sur la page [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion). Celles-ci sont soit des municipalities (communes), des postcodes (codes postaux), des groupes (voies/lieux-dits), des housenumbers (numéros dans une voie/lieu-dit) ou des positions (géométries ponctuelles du numéro)
+L'API de gestion de la BAN permet de lire / créer / modifier les objets de la Base Adresse Nationale. Les **différentes ressources** disponibles sont décrites sur la page [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion). Celles-ci sont soit des municipalities (communes), des postcodes (codes postaux), des groupes (voies/lieux-dits), des housenumbers (numéros dans une voie/lieu-dit) ou des positions (géométries ponctuelles du numéro).
 
-L'API de gestion de la BAN est une **API REST**, dont l'utilisation est soumise à des **CGU** ou une **charte d'expérimentation** pendant la période de test. Un **token** est nécessaire pour accéder à l'API. Il faut le demander toutes les 24h.   
+L'API de gestion de la BAN est une **API REST**, dont l'utilisation est soumise à des **CGU** ou une **charte d'expérimentation** pendant la période de test. Un **token** est nécessaire pour accéder à l'API. Il faut le demander toutes les 24h. La procédure de demande d'un token est décrite dans le prochain chapitre.
 
 L'API permet d'envoyer **des requêtes de différents types**, détaillées dans les chapitres suivants : 
 
@@ -18,8 +18,10 @@ Il est aussi possible de valider une version d'un objet en lui mettant un **flag
 
 En retour de ces différents requêtes, on obtient un code http et un ou n objets de la BAN en json (cf retour API).
 
+(**TODO** : donner l'URL de prod de l'API).
+
 # Token / Droit
-Pour pouvoir utiliser l'API, il faut disposer d'un token 
+Pour pouvoir utiliser l'API, il faut disposer d'un token, dérivé d'un client_id et d'un secret, ce qui sont nominati et doit être précisé en tant que client de la BAN.
 (**TODO** renvoyer vers une page décrivant comment obtenir un token).
 
 Ensuite le token est à placer dans le header de la requête http de la façon suivante (Exemple donné pour le token "xxx"):
@@ -30,8 +32,9 @@ Ensuite le token est à placer dans le header de la requête http de la façon s
 Chaque token est associé à un profil permettant de lire/écrire/modifier un ensemble de ressources (cf [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion))
 
 
-# Retour de l'API 
-En retour, on obtient :
+
+# Description des retours de l'API 
+En retour d'une requête de l'API, on obtient :
 
 - un **code http** indiquant si la requête s'est correctement déroulée ou non :
 	- 200 (Ok : GET, PUT et PATCH)
@@ -105,7 +108,7 @@ En retour, on obtient :
 
 ````
 
-# GET
+# Description des requêtes GET
 Ces requêtes permettent de lire un ou n objets de la BAN.
 
 Remarques préalables: 
@@ -231,7 +234,7 @@ Ces requêtes permettent d'obtenir les enfants à partir de leur parent :
 
 	http://rks0911w262.ign.fr:5959/municipality/ban-municipality-6513dabc72ec472abfbdbc52e5bef2d1/version/1
 
-# POST
+# Description des requêtes POST
 
 **/{ressource}**: créé un objet de la {ressource}. Le corps de la requête doit contenir les différents champs de l'objet à créer en json: {"champ1":"valeur1","champ2":"valeur2" ... } 
 
@@ -249,7 +252,7 @@ Les champs suivants sont obligatoires lors des POST :
 - housenumber : parent (lien vers le groupe principal)
 - position : center ou name, kind, positioning, lien vers le house number
 
-# PUT
+# Description des requêtes PUT
 
  
 **/{ressource}/{id}**: modifie l'objet d'identifiant {id} de la {ressource}. Le corps de la requête doit contenir les différents champs de l'objet à créer : {"champ1":"valeur1","champ2":"valeur2" ... } 
@@ -264,7 +267,7 @@ Exemple :
 	http://rks0911w262.ign.fr:5959/municipality/ban-municipality-6513dabc72ec472abfbdbc52e5bef2d1
 	corps en json : {"insee":"99999","name":"Toto-sur-Seine", "version":"2"}
 
-# PATCH
+# Description des requêtes PATCH
 
 **/{ressource}/{id}** : met à jour un ou plusieurs champs d'un objet de la BAN (cf PUT pour plus de détails). 
 
@@ -274,16 +277,16 @@ Exemple :
 	corps en json : {"name":"Toto-sur-Seine", "version":"3"}
 
 
-# DELETE
+# Description des requêtes DELETE
 
 **/{ressource}/{id}** : marque comme détruit l'objet d'identifiant {id} de la ressource {ressource}
 
-# DIFF
+# Description des requêtes DIFF
 
 **/diff** : permet d'obtenir la liste des opérations ayant créées ou modifiées des objets de la ban.
 Plus exactement, on récupère le type de l'opération, la ressource concernée, un différentiel des anciennes/nouvelles valeurs, l'objet ancien et l'objet nouveau (cf [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion) pour plus de détails).
 
-# FLAG
+# Description des requêtes FLAG
 
 **/{ressource}/{id}/versions/{version}/flag** : valide ou enlève la validation de la version {version} de l'objet {id}.
 
