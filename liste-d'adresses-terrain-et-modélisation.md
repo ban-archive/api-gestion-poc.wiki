@@ -78,10 +78,12 @@ Exemple: sur murat le quaire la rue avenue du maréchal leclerc est en linéaire
 10. Les empilements d’adresses IGN  
 
 Les piles à l'IGN (Exemple: résidence Les sablons à Port Leucate )
+
 => 1 housenumber par numéro et la meilleure position
 
 Si les empilements d’adresses se font sur des voies de type différent  
-Exemple: La rue a le même nom de rue sur les 2 communes mais il y a des adresses  ID_SGA pour chaque commune, ce qui crée un empilement. Exemple : sur murat le quaire la rue avenue du maréchal leclerc est en linéaire et sur la bourboule la rue est en métrique.   
+Exemple: La rue a le même nom de rue sur les 2 communes mais il y a des adresses  ID_SGA pour chaque commune, ce qui crée un empilement. Exemple : sur murat le quaire la rue avenue du maréchal leclerc est en linéaire et sur la bourboule la rue est en métrique. 
+  
 => créer des group avec des adressing différents
 
 
