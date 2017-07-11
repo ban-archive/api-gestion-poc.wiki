@@ -1,7 +1,7 @@
 # Généralités sur l'API de gestion BAN
 L'API de gestion de la BAN permet de lire / créer / modifier les objets de la Base Adresse Nationale. Les **différentes ressources** disponibles sont décrites sur la page [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion). Celles-ci sont soit des municipalities (communes), des postcodes (codes postaux), des groupes (voies/lieux-dits), des housenumbers (numéros dans une voie/lieu-dit) ou des positions (géométries ponctuelles du numéro)
 
-L'API de gestion de la BAN est une **API REST**, dont l'utilisation est soumise à des **CGU**. Un **token** est nécessaire.   
+L'API de gestion de la BAN est une **API REST**, dont l'utilisation est soumise à des **CGU** ou une **charte d'expérimentation** pendant la période de test. Un **token** est nécessaire pour accéder à l'API. Il faut le demander toutes les 24h.   
 
 L'API permet d'envoyer **des requêtes de différents types**, détaillées dans les chapitres suivants : 
 
