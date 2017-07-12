@@ -1,3 +1,5 @@
+Remarque préalable : tous les exemples donnés sur cette page sont sur des identifiants/objets fictifs et ne sont pas rejouable à l'identique.
+
 # Généralités sur l'API de gestion BAN
 L'url de l'api de gestion de production est https://api-ban.ign.fr/.
 
