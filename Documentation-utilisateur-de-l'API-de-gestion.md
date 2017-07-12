@@ -29,6 +29,7 @@ A partir du client_id et du secret, l'utilisateur obtient un token qui est valab
 Faire une requête POST avec : 
 - la route suivante : https://api-ban.ign.fr/token/ 
 - les paramètres suivants : 
+
 Champs|Clé|Valeur
 :-----|:---|:----------
 Header|Content-Type|application/x-www-form-urlencoded
@@ -38,6 +39,7 @@ Body  |grant_type|client_credentials
 Body  |email 	|l'email du client
 
 En retour on obtient un json avec le token, comme : 
+````
 {
   "token_type": "Bearer",
   "client": "10",
@@ -49,7 +51,7 @@ En retour on obtient un json avec le token, comme :
   "expires_in": 3600,
   "grant_type": "client_credentials" 
 }
-
+````
 
 Ensuite le token est à placer dans le header des requêtes http de la façon suivante (Exemple donné pour le token "xxx"):
 
