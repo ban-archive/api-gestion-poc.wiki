@@ -1,7 +1,9 @@
 # Généralités sur l'API de gestion BAN
+L'url de l'api de gestion de production est https://api-ban.ign.fr/.
+
 L'API de gestion de la BAN permet de lire / créer / modifier les objets de la Base Adresse Nationale. Les **différentes ressources** disponibles sont décrites sur la page [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion). Celles-ci sont soit des municipalities (communes), des postcodes (codes postaux), des groupes (voies/lieux-dits), des housenumbers (numéros dans une voie/lieu-dit) ou des positions (géométries ponctuelles du numéro).
 
-L'API de gestion de la BAN est une **API REST**, dont l'utilisation est soumise à des **CGU** ou une **charte d'expérimentation** pendant la période de test. Un **token** est nécessaire pour accéder à l'API. Il faut le demander toutes les 24h. La procédure de demande d'un token est décrite dans le prochain chapitre.
+L'API de gestion de la BAN est une **API REST**, dont l'utilisation est soumise à des **CGU** ou une **charte d'expérimentation** pendant la période de test. Un **token** est nécessaire pour accéder à l'API. La procédure de demande et d'utilisation du token est décrite dans le prochain chapitre.
 
 L'API permet d'envoyer **des requêtes de différents types**, détaillées dans les chapitres suivants : 
 
@@ -18,10 +20,23 @@ Il est aussi possible de valider une version d'un objet en lui mettant un **flag
 
 En retour de ces différents requêtes, on obtient un code http et un ou n objets de la BAN en json (cf retour API).
 
-(**TODO** : donner l'URL de prod de l'API).
-
-# Token / Droit
+# Obtenir et utiliser un token
 Pour pouvoir utiliser l'API, il faut disposer d'un token, dérivé d'un client_id et d'un secret, ce qui sont nominati et doit être précisé en tant que client de la BAN.
+
+Le client_id et le secret sont créés et fournis par le gestionnaire de la ban. Ils sont associés à l'utilisateur. Le gestionnaire configure aussi le profil qui contient notamment les droits de l'utilisateur sur les ressources de la BAN (lecture/écriture/modification/suppression).
+
+A partir du client_id et du secret, l'utilisateur obtient un token qui est valable 1 h. Passé cette période, il doit le redemander. Voici la procédure pour obtenir le token : 
+Faire une requête POST avec : 
+- la route suivante : https://api-ban.ign.fr/token/ 
+- les paramètres suivants : 
+	Clé 	Valeur 
+Header 	Content-Type 	application/x-www-form-urlencoded 
+Body 	client_id 	client_id
+Body 	client_secret 	client_secret
+Body 	grant_type 	client_credentials 
+Body 	email 	l'email du client 
+
+
 (**TODO** renvoyer vers une page décrivant comment obtenir un token).
 
 Ensuite le token est à placer dans le header de la requête http de la façon suivante (Exemple donné pour le token "xxx"):
