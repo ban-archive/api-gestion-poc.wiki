@@ -29,24 +29,32 @@ A partir du client_id et du secret, l'utilisateur obtient un token qui est valab
 Faire une requête POST avec : 
 - la route suivante : https://api-ban.ign.fr/token/ 
 - les paramètres suivants : 
-	Clé 	Valeur 
-Header 	Content-Type 	application/x-www-form-urlencoded 
-Body 	client_id 	client_id
-Body 	client_secret 	client_secret
-Body 	grant_type 	client_credentials 
-Body 	email 	l'email du client 
+Champs|Clé|Valeur
+:-----|:---|:----------
+Header|Content-Type|application/x-www-form-urlencoded
+Body  |client_id|<xxxxx.....>
+Body  |client_secret|<yyyy.....>
+Body  |grant_type|client_credentials
+Body  |email 	|l'email du client
+
+En retour on obtient un json avec le token, comme : 
+{
+  "token_type": "Bearer",
+  "client": "10",
+  "client_id": " b19c1de0-ac9e-40f9-......",
+  **"access_token": " 7ecvlc05xqF0gWBp2gTd9mzTClyj.."**,
+  "email": "xxx@yyy",
+  "scope": "contrib",
+  "client_secret": "LOwMlTlvER5ZBw95ChLeNxfb....",
+  "expires_in": 3600,
+  "grant_type": "client_credentials" 
+}
 
 
-(**TODO** renvoyer vers une page décrivant comment obtenir un token).
-
-Ensuite le token est à placer dans le header de la requête http de la façon suivante (Exemple donné pour le token "xxx"):
+Ensuite le token est à placer dans le header des requêtes http de la façon suivante (Exemple donné pour le token "xxx"):
 
 - Champ "Authorization"
 - Valeur "Bearer xxx"
-
-Chaque token est associé à un profil permettant de lire/écrire/modifier un ensemble de ressources (cf [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion))
-
-
 
 # Description des retours de l'API 
 En retour d'une requête de l'API, on obtient :
@@ -64,7 +72,7 @@ En retour d'une requête de l'API, on obtient :
 
 - **les objets en json** (cf [ressources de l'API](https://github.com/BaseAdresseNationale/ban/wiki/Ressources-de-l%27API-de-gestion) pour une description des différents champs de chaque ressource)
 
- --soit une collection d'objets : (exemple pour http://rks0911w262.ign.fr:5959/municipality )   
+ --soit une collection d'objets : (exemple pour https://api-ban.ign.fr/municipality )   
 
 ````
 	{
@@ -100,7 +108,7 @@ En retour d'une requête de l'API, on obtient :
 
 ````
 
-  -- soit un objet : (exemple pour http://rks0911w262.ign.fr:5959/municipality/ban-municipality-11e80cc7e7d44e478cf5abad72b6a511)
+  -- soit un objet : (exemple pour https://api-ban.ign.fr/municipality/ban-municipality-11e80cc7e7d44e478cf5abad72b6a511)
 	   
 ````
 	{
@@ -128,7 +136,7 @@ Ces requêtes permettent de lire un ou n objets de la BAN.
 
 Remarques préalables: 
 
-- devant chaque requête, il faut ajouter l'url du serveur ban. Dans les exemples, http://rks0911w262.ign.fr:5959 représente l'url d'une instance fictive de l'api
+- devant chaque requête, il faut ajouter l'url du serveur ban. Dans les exemples, https://api-ban.ign.fr
 - les ressources ({ressource}) sont à choisir parmi (municipality, postcode, group, housenumber, position) 
 
 
@@ -136,39 +144,39 @@ Remarques préalables:
 
 **/{ressource}** : renvoie les 20 premiers objets de la {ressource} (municipality, postcode, group, housenumber, position)
 
-	http://rks0911w262.ign.fr:5959/municipality
+	https://api-ban.ign.fr/municipality
 
 **/{ressource}?limit={n}&offset={m}** : renvoie n objets de la {ressource}. Si {m} vaut 0, renvoie les n premiers objets. Autrement les n premiers objets à partir du {m} ième objets (tri sur les identifiants)
 
-	http://rks0911w262.ign.fr:5959/municipality?limit=5
+	https://api-ban.ign.fr/municipality?limit=5
 
 **/{ressource}?fields={field}** : renvoie les attributs {field} des 20 premiers objets {ressource}
 
-	http://rks0911w262.ign.fr:5959/municipality?fields=insee,name
+	https://api-ban.ign.fr/municipality?fields=insee,name
 
 **&** : ajoute une condition
 
-	http://rks0911w262.ign.fr:5959/municipality?fields=insee&limit=5
+	https://api-ban.ign.fr/municipality?fields=insee&limit=5
 
 **/housenumber?west={lon1}&south={lat1}&east={lon2}&north={lat2}** : renvoie les 20 premiers housenumbers dans la boîte englobante (lon1, lat1, lon2, lat2 en WGS84). On peut obtenir plus d'objets en jouant sur le paramètre limit.
 
-	http://rks0911w262.ign.fr:5959/housenumber?west=-0.24&south=44.90&east=-0.22&north=44.91
+	https://api-ban.ign.fr/housenumber?west=-0.24&south=44.90&east=-0.22&north=44.91
 
 ## GET d'un objet
 
 **/{ressource}/{id}** : renvoie l'objet de la {ressource} ayant l'identifiant {id}
 
-	http://rks0911w262.ign.fr:5959/municipality/ban-municipality-6513dabc72ec472abfbdbc52e5bef2d1
+	https://api-ban.ign.fr/municipality/ban-municipality-6513dabc72ec472abfbdbc52e5bef2d1
 
 **/{ressource}/{champ}:{valeur}** : renvoie l'object de la {ressource} ayant l'attribut {champ}={valeur}. Ne fonctionne que si le {champ} est un identifiant.
 
-	http://rks0911w262.ign.fr:5959/municipality/insee:24335
+	https://api-ban.ign.fr/municipality/insee:24335
 
 ## Affichage des objets liés
 
 Par défaut, le get standard ne récupère que les identifiants des objets liés :
 
-	http://rks0911w262.ign.fr:5959/group/ban-group-143510aa44704d0f93c0b22464bf51a3
+	https://api-ban.ign.fr/group/ban-group-143510aa44704d0f93c0b22464bf51a3
 
 	{
 		"fantoir": "060070620"
@@ -188,7 +196,7 @@ Quelques exemples:
 
 **/{ressource}/{id}?fields=\*.*** : renvoie l'objet de la {ressource} ayant  l'identifiant {id} ainsi que les objets liés directement à cet objet.
 
-	http://rks0911w262.ign.fr:5959/group/ban-group-143510aa44704d0f93c0b22464bf51a3?fields=*.*
+	https://api-ban.ign.fr/group/ban-group-143510aa44704d0f93c0b22464bf51a3?fields=*.*
 	
 	{
 		"fantoir": "060070620"
@@ -219,9 +227,9 @@ Ces requêtes permettent d'obtenir les enfants à partir de leur parent :
 
 **/group?municipality={champ}:{valeur}** : renvoie les groups liés à la municipality ayant le {champ}={valeur}
 
-	http://rks0911w262.ign.fr:5959/group?municipality=id:ban-municipality-6513dabc72ec472abfbdbc52e5bef2d1
+	https://api-ban.ign.fr/group?municipality=id:ban-municipality-6513dabc72ec472abfbdbc52e5bef2d1
 
-	http://rks0911w262.ign.fr:5959/group?municipality=insee:24335
+	https://api-ban.ign.fr/group?municipality=insee:24335
 
 **/postcode?municipality={champ}:{valeur}** : renvoie les postcodes liés à la municipality ayant le {champ}={valeur}
 
@@ -231,11 +239,11 @@ Ces requêtes permettent d'obtenir les enfants à partir de leur parent :
 
 **/housenumber?parent={id}** : renvoie les housenumbers ayant pour groupe principal le groupe d'identifiant {id} (relation parent)
 
-	http://rks0911w262.ign.fr:5959/housenumber?parent=ban-group-83b206e1b4da4f4ca5778ee30fe0dead
+	https://api-ban.ign.fr/housenumber?parent=ban-group-83b206e1b4da4f4ca5778ee30fe0dead
 
 **/housenumber?ancestors={id}** : renvoie les housenumbers ayant pour groupe secondaire le groupe d'identifiant {id} (relation ancestors)
 
-	http://rks0911w262.ign.fr:5959/housenumber?ancestors=ban-group-83b206e1b4da4f4ca5778ee30fe0dead
+	https://api-ban.ign.fr/housenumber?ancestors=ban-group-83b206e1b4da4f4ca5778ee30fe0dead
 
 **/position?housenumber={champ}:{valeur}** : renvoie les positions liées au housenumber ayant le {champ}={valeur}
 
@@ -243,11 +251,11 @@ Ces requêtes permettent d'obtenir les enfants à partir de leur parent :
 
 **/{ressource}/{id}/versions** : renvoie les versions de l'objet d'identifiant {id} de la {ressource} 
 
-	http://rks0911w262.ign.fr:5959/municipality/ban-municipality-6513dabc72ec472abfbdbc52e5bef2d1/versions
+	https://api-ban.ign.fr/municipality/ban-municipality-6513dabc72ec472abfbdbc52e5bef2d1/versions
 
 **/{ressource}/{id}/versions/{version}** : renvoie la version {version} de l'objet ayant l'identifiant {id} de la ressource {ressource}
 
-	http://rks0911w262.ign.fr:5959/municipality/ban-municipality-6513dabc72ec472abfbdbc52e5bef2d1/version/1
+	https://api-ban.ign.fr/municipality/ban-municipality-6513dabc72ec472abfbdbc52e5bef2d1/version/1
 
 # Description des requêtes POST
 
@@ -256,7 +264,7 @@ Ces requêtes permettent d'obtenir les enfants à partir de leur parent :
 
 Exemple :
 
-	http://rks0911w262.ign.fr:5959/municipality
+	https://api-ban.ign.fr/municipality
 	corps en json : {"insee":"99999","name":"Toto-sur-Seine"}
 
 Les champs suivants sont obligatoires lors des POST :
@@ -279,7 +287,7 @@ Cette requête nécessite aussi de passer **un numéro de version**. Celui-ci do
 
 Exemple :
 
-	http://rks0911w262.ign.fr:5959/municipality/ban-municipality-6513dabc72ec472abfbdbc52e5bef2d1
+	https://api-ban.ign.fr/municipality/ban-municipality-6513dabc72ec472abfbdbc52e5bef2d1
 	corps en json : {"insee":"99999","name":"Toto-sur-Seine", "version":"2"}
 
 # Description des requêtes PATCH
@@ -288,7 +296,7 @@ Exemple :
 
 Exemple :
 
-	http://rks0911w262.ign.fr:5959/municipality/ban-municipality-6513dabc72ec472abfbdbc52e5bef2d1
+	https://api-ban.ign.fr/municipality/ban-municipality-6513dabc72ec472abfbdbc52e5bef2d1
 	corps en json : {"name":"Toto-sur-Seine", "version":"3"}
 
 
@@ -308,4 +316,4 @@ Plus exactement, on récupère le type de l'opération, la ressource concernée,
 Le corps de la requête doit contenir le booléen status qui précise si c'est une validation ou le contraire :
 {"status": True}
 
-	http://rks0911w262.ign.fr:5959/group/ban-group-a83a45832b1047309ac6dcae8f5585e7/versions/4/flag
+	https://api-ban.ign.fr/group/ban-group-a83a45832b1047309ac6dcae8f5585e7/versions/4/flag
