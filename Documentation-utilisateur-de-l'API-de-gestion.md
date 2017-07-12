@@ -81,7 +81,7 @@ En retour d'une requête de l'API, on obtient :
 ````
 	{
 	"total": 36703
-	"next": "http://rks0911w262.ign.fr:5959/municipality/?offset=20"
+	"next": "https://api-ban.ign.fr/municipality/?offset=20"
 	"collection": [20]
 	- 0:  {
 		"name": "L'Abergement-Clémenciat"
