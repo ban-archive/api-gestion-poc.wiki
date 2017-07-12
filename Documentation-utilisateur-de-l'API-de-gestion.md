@@ -21,9 +21,9 @@ Il est aussi possible de valider une version d'un objet en lui mettant un **flag
 En retour de ces différents requêtes, on obtient un code http et un ou n objets de la BAN en json (cf retour API).
 
 # Obtenir et utiliser un token
-Pour pouvoir utiliser l'API, il faut disposer d'un token, dérivé d'un client_id et d'un secret, ce qui sont nominati et doit être précisé en tant que client de la BAN.
+Pour pouvoir utiliser l'API, il faut disposer d'un token, dérivé d'un client_id et d'un secret.
 
-Le client_id et le secret sont créés et fournis par le gestionnaire de la ban. Ils sont associés à l'utilisateur. Le gestionnaire configure aussi le profil qui contient notamment les droits de l'utilisateur sur les ressources de la BAN (lecture/écriture/modification/suppression).
+Le client_id et le secret sont créés et fournis par le gestionnaire de la ban. Ils sont nominati et associés au client. Le gestionnaire configure aussi le profil du client qui contient notamment les droits de l'utilisateur sur les ressources de la BAN (lecture/écriture/modification/suppression).
 
 A partir du client_id et du secret, l'utilisateur obtient un token qui est valable 1 h. Passé cette période, il doit le redemander. Voici la procédure pour obtenir le token : 
 Faire une requête POST avec : 
