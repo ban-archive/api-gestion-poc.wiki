@@ -1,4 +1,3 @@
-# Les comptes-rendus du projet BAN
 
 **OpenLab:**
 - [BAN_OpenLab1_CR_20151215.pdf](https://github.com/etalab/ban/files/112600/BAN_OpenLab1_CR_20151215.pdf)
