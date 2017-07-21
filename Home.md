@@ -6,4 +6,7 @@
 * Principes de la base BAN: https://github.com/BaseAdresseNationale/api-gestion/wiki/Initialisation-des-donn%C3%A9es 
 
 #  Documentation programmeur
-* https://github.com/BaseAdresseNationale/api-gestion/wiki/Tutorial-d'installation-sur-un-serveur-de-production
+* Tutorial d'installation sur un serveur: https://github.com/BaseAdresseNationale/api-gestion/wiki/Tutorial-d'installation-sur-un-serveur-de-production
+
+# Informations diverses
+* Comptes-rendus du projet: https://github.com/BaseAdresseNationale/api-gestion/wiki/Comptes-Rendus-du-projet-BAN 
