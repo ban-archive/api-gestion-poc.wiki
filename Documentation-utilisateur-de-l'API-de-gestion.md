@@ -308,6 +308,8 @@ Exemple :
 
 **/{ressource}/{id}** : marque comme détruit l'objet d'identifiant {id} de la ressource {ressource}
 
+On peut réactiver une ressource détruite en faisant un PUT sur cette ressource.
+
 # Description des requêtes DIFF
 
 **/diff** : permet d'obtenir la liste des opérations ayant créées ou modifiées des objets de la ban.
